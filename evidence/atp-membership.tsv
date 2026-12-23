@@ -1,0 +1,6 @@
+ko	cog	ko_size	cog_size	shared_ids	shared_identical_sequence	membership_jaccard	ko_archaea	ko_bacteria	cog_archaea	cog_bacteria	ko_unknown_domain	cog_unknown_domain
+K02117	COG1155	376	376	376	376	1.0	295	81	295	81	0	0
+K02118	COG1156	374	374	374	374	1.0	295	79	295	79	0	0
+K02123	COG1269	382	382	382	382	1.0	301	81	301	81	0	0
+K02124	COG0636	356	664	356	356	0.536144578313253	271	85	275	389	0	0
+K02110	COG0636	336	664	336	336	0.5060240963855421	9	327	275	389	0	0

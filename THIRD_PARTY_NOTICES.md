@@ -1,0 +1,7 @@
+# Rights and attribution
+
+- Moody et al. (2024), DOI 10.1038/s41559-024-02461-1, supplies the primary data tables and claim locations. The paper is CC BY 4.0 subject to third-party credit lines. The audit attributes original values and separates its calculations. Original illustrations and source supplements are retrieved separately. [Article and supplementary data](https://doi.org/10.1038/s41559-024-02461-1)
+- The authors’ Figshare deposit supplies the genome data and FASTA membership. The curated release references member names and computed checksums and supplies derived comparison results. The upstream ZIP and its contents retain their original terms. [Figshare deposit](https://doi.org/10.6084/m9.figshare.24428659)
+- The Bristol deposit uses the Non-Commercial Government Licence. This repository references the deposit without bundling its archive. [Bristol record](https://doi.org/10.5523/bris.405xnm7ei36d2cj65nrirg3ip)
+- KEGG is maintained by Kanehisa Laboratories. The release uses identifiers, derived numerical results and references to database definitions. KEGG maps, raw records and definition dumps are excluded. Use of the API is subject to published access terms. [KEGG terms](https://www.kegg.jp/kegg/legal.html) · [API terms](https://www.kegg.jp/kegg/rest/rest.html)
+- COG is maintained by NCBI. Historical probabilities and membership are those in Moody et al.’s deposit. Current COG descriptions are used for reference attribution. [NCBI COG](https://www.ncbi.nlm.nih.gov/research/cog/)

@@ -1,0 +1,51 @@
+id	domain	claim	class	source_location	architecture_id	definition_scope	limitation
+P01	Energy	ATP synthesis apparatus	A	Main 44,47; Fig3	ATP_core	named V/A catalytic/membrane subunits; exact stated architecture	named subunit support; capability conditional
+P02	Energy	Chemiosmotic ion coupling and gradients	X	Main 44,47; Fig3	ATP_either	modern reference F/V; no specific ancestral pump asserted	unknown membrane gradient
+P03	Energy	NiFe hydrogen metabolism	D	Main 43; SI Hydrogenases	H2_named	alternative named Hya and Mvh catalytic pairs/complex	uptake direction not established
+P04	Energy	Hydrogenase maturation	A	SI Hydrogenases	Hyp_named	authors named HypCDEF	subset of maturation
+P05	Energy	Energy-conserving hydrogenase / ion pumping	X	SI Hydrogenases; Fig3	Ech	canonical Ech complex benchmark; only C/E named	ancestral alternatives unresolved
+P06	Energy	Anaerobic respiration via nitrite reduction	D	SI Nitrogen metabolism	NirBD	named nitrite reductase large + small subunit, modern necessary pair	authors explicitly call evidence uncompelling
+P07	Energy	Anaerobic physiology	B	Abstract; Main 43		absence of terminal oxidases; SI Cytochrome K15408 exception	negative evidence insufficient to specify physiology
+P08	Energy	Methanogenic physiology unlikely	E	Main 43	M00617	reference module set, negative claim	not positive capability
+P09	Energy	Photosynthesis unlikely	E	Main 43	M00611	reference oxygenic module set, negative claim	not positive capability
+P10	Carbon	Acetogenic growth and carbon fixation	B	Abstract; Main 43,60; Fig2/3	WLP_either	documented bacterial/archaeal reference branches; necessary subsets	function requires coupling and substrates
+P11	Carbon	Carbonyl acetyl-CoA assembly	C	Fig2 complete WLP; Data3 M00422	M00422	KEGG reference carbonyl module	methyl supply separate
+P12	Carbon	Acetate production / fermentation niche	D	Main 53,55,60; Fig3	M00579	canonical acetate kinase module; alternative route possible	conditional ecological output
+P13	Carbon	Glycolysis / gluconeogenesis	B	Main 43; SI Topology I	Glycolysis_or_gluconeogenesis	alternative direction module union, not flux	modern module proxy
+P14	Carbon	TCA cycle near completeness	C	Fig2; Main 43; SI Topology I	M00009	reference full TCA module; explicitly some steps missing	near-complete is component description
+P15	Carbon	Pentose phosphate biosynthesis	A	Main 43	PPP_either	reference broader pathway	almost all enzymes claim
+P16	Carbon	Organoheterotrophic growth	D	Main 43,52–53		energy substrate transport and catabolism unspecified	cannot infer growth from pathway alone
+P17	Carbon	Autotrophic growth on H2 and CO2	D	Main 43,52–54	Autotrophy_proxy	WLP necessary subsets + H2 named	energy balance unresolved
+P18	Nutrients	Assimilatory nitrate reduction	B	Main 45; SI Nitrogen metabolism	N_assim	named narB + nirA; compact author-specific pair	complete pathway at loose threshold
+P19	Nutrients	Dissimilatory nitrate reduction	D	SI Nitrogen metabolism	M00530	reference module; nitrogen respiration uncertain	authors qualify weak support
+P20	Nutrients	Nitrogen fixation unlikely	E	Main 49; SI Nitrogen metabolism	M00175	reference module negative inference	not positive capability
+P21	Nutrients	Assimilatory sulfate reduction	B	Main 45; SI Sulfate reduction	S_assim_named	OR sulfate activation + reductase and sulfite enzyme named	named portion; ATP activation/cofactor support required
+P22	Biosynthesis	Amino acid biosynthesis repertoire	A	Main 45; SI aminoacyl-tRNA synthetases		37 partially complete pathways, not complete all AA routes	module survey separately, cannot choose unique whole event
+P23	Biosynthesis	Purine biosynthesis	A	SI Nucleic acids	Purine_benchmark	adenine/guanine partial support; reference modules	not complete de novo asserted
+P24	Biosynthesis	Pyrimidine biosynthesis	A	SI Nucleic acids	Pyrimidine_benchmark	cytosine/uracil partial support; reference modules	not complete de novo asserted
+P25	Biosynthesis	Thymidine synthesis	B	SI Nucleic acids	Thymidine_named	alternative thymidylate synthases; proxy for dTMP	salvage/de novo unknown
+P26	Biosynthesis	Thymine synthesis unsupported	E	SI Nucleic acids		authors distinguish thymidine, thymine	unresolved molecular definition
+P27	Biosynthesis	Cofactor biosynthesis / metal use	X	Main 43–45; Fig2; SI Hydrogenases		cofactor module survey, no specific complete biosynthesis claim	conditional requirements
+P28	Cellular	Phospholipid membrane composition	D	Main 47; Fig3	Lipid_named	named ester/ether related enzymes; not membrane composition	explicitly inconclusive
+P29	Cellular	Isoprenoid/mevalonate pathway	A	Main 47	Mevalonate_named	named four activities; alternative annotation where documented	components, not complete pathway
+P30	Cellular	Peptidoglycan-related machinery	A	Main 47	PG_named	mraY and murC named	not whole cell wall
+P31	Cellular	Cytoskeletal MreB homolog	A	Main 47	MreB	named KO	homology only
+P32	Cellular	Protein targeting/translocation	B	Main 47–48; Fig3	Sec_named	SecA/Y plus SecE alternatives as benchmark	Sec duplication independent evidence
+P33	Cellular	Cell division	X	Main 47; Fig3		no complete division machinery asserted	not inferred from MreB alone
+P34	Information	Translation / ribosomal architecture	B	Main 42,48; SI Ribosomal proteins		52/34 protein counts and independently known universal translation	no unique minimal ribosome set defined
+P35	Information	Aminoacyl-tRNA charging	A	Main 42,48; SI Aminoacyl-tRNA synthetases	AA_named	10 high-support charging families as stated; alternatives for Lys/Gly	KO assignment may differ across lineages
+P36	Information	DNA replication	B	SI DNA replication	Replication_named	named polymerase alternatives + ligase, minimum proxy	no complete replication system established
+P37	Information	Transcription	B	SI DNA replication	Transcription_named	named catalytic subunit alternatives, minimum proxy	ancient subunit homology independent
+P38	Information	DNA repair	D	Main 54; SI Spore photoproduct lyase	Repair_named	spore lyase homolog; functional extrapolation uncertain	UV role not established
+P39	Information	Genome maintenance / reverse gyrase	A	Main 54; SI Reverse gyrase	Reverse_gyrase	named homolog	ancestry and thermophile interpretation caveated
+P40	Defence	Cas effector-stage immunity	B	Abstract; Main 46; Fig3	Cas_effector_named	named Cas6 + Cas10 alternative + RNA binding homolog	interference, guides, function unresolved
+P41	Defence	Cas1/Cas2 adaptation absence	E	Main 46	Cas_adaptation	named Cas1/2 joint event; absence claim inconsistent	negative premise
+P42	Defence	Virus arms race	D	Main 46		conditional defence homolog interpretation	no viral ecology reconstruction
+P43	Ecology	Surface / UV-exposed ecology	D	Main 54; SI Spore photoproduct lyase		functional annotation ambiguous	environment not identifiable
+P44	Ecology	Thermophily / deep hydrothermal ecology	D	Main 54; SI Reverse gyrase		reverse gyrase classification explicitly ambiguous	environment not identifiable
+P45	Ecology	Community dependence and established ecosystem	B	Abstract; Main 50,53,60; Fig3		conditional metabolic niche, contemporaries unobserved	independent ecological model
+P46	Ecology	Methanogenic partners and hydrogen recycling	D	Main 55–57; Fig3		exogenous community and photochemistry assumptions	no joint gene support for partners
+P47	Ecology	Primary productivity 1–7e12 mol C/yr	D	Main 57; Fig3		external model outputs conditional on physiology and H2	not a gene-presence event
+P48	Ecology	Hydrogen limitation rather than nitrogen	D	Main 58		external stoichiometry and HCN supply	not a gene-presence event
+P49	Ecology	Nutrient recycling and CO-consumer niche	D	Main 55–58; Fig3		external model conditional on acetate/CO production	not a gene-presence event
+P50	Cellular	Prokaryote-grade complexity	B	Abstract; Main 47,60		genome estimates and machinery evidence, graded interpretation	not a Boolean capability

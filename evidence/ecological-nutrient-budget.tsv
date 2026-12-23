@@ -1,0 +1,7 @@
+quantity	unit	value	assumption
+N required at example burial	mol N/yr	142857142857.14285	balance at published C:N
+Lightning fraction of demand	fraction	0.021	full capture and assimilation
+HCN fraction of demand	fraction	21.0	full deposition and assimilation
+HCN capture required	fraction	0.047619047619047616	no other N source
+Lightning-only supported C burial	mol C/yr	21000000000.0	full capture and assimilation
+Recycling for tenfold gross H2	fraction	0.9	constant linear recycling fraction

@@ -1,0 +1,647 @@
+architecture	method	lower	upper	unknown	unknown_families	calculation	lower_certificate	upper_certificate	event
+M00001	focal	0.0	0.08204332547721051	6		sharp_disjoint_factorization			
+M00001	ml	0.0	0.35367023733508274	6		sharp_disjoint_factorization			
+M00001	cog	0.0	0.934946295314672	24		sharp_disjoint_factorization			
+M00002	focal	0.0	0.08204332547721051	2		sharp_read_once			
+M00002	ml	0.0	0.35367023733508274	2		sharp_read_once			
+M00002	cog	0.0	0.934946295314672	7		sharp_read_once			
+M00003	focal	0.0	0.069022353668511	2		sharp_read_once			
+M00003	ml	0.0	0.330996668723028	2		sharp_read_once			
+M00003	cog	0.0	0.0062959783635876	11		sharp_read_once			
+M00307	focal	0.7481908681683898	1.0	5		sharp_read_once			
+M00307	ml	0.766615888697431	1.0	5		sharp_read_once			
+M00307	cog	0.0	1.0	15		sharp_read_once			
+M00009	focal	0.0	0.295242743637923	11		sharp_read_once			
+M00009	ml	0.0	0.8225120201231452	11		sharp_read_once			
+M00009	cog	0.0	1.0	34		sharp_read_once			
+M00010	focal	0.0	0.980806971099745	2		sharp_read_once			
+M00010	ml	0.0	1.0	2		sharp_read_once			
+M00010	cog	0.0	1.0	6		sharp_read_once			
+M00011	focal	0.0	0.295242743637923	9		sharp_read_once			
+M00011	ml	0.0	0.8225120201231452	9		sharp_read_once			
+M00011	cog	0.0	1.0	28		sharp_read_once			
+M00004	focal	0.0	0.0186368338065637	2		sharp_read_once			
+M00004	ml	0.0	0.508818576053052	2		sharp_read_once			
+M00004	cog	0.0	0.0928993454322906	11		sharp_read_once			
+M00007	focal	0.0	0.0186368338065637	1		sharp_read_once			
+M00007	ml	0.0	0.508818576053052	1		sharp_read_once			
+M00007	cog	0.0	1.0	5		sharp_read_once			
+M00580	focal	0.6420442350654529	0.696892304252466	0		sharp_read_once			
+M00580	ml	0.13859244451663688	0.5989108811389621	0		sharp_read_once			
+M00580	cog	0.0	0.805649251375177	3		sharp_read_once			
+M00008	focal	0.0	0.0070513287884643	0		sharp_read_once			
+M00008	ml	0.0	0.0178101996788502	0		sharp_read_once			
+M00008	cog	0.0	0.114392340232475	3		sharp_read_once			
+M00308	focal	0.0	0.0016583856214034	2		sharp_read_once			
+M00308	ml	0.0	0.0031098274903751	2		sharp_read_once			
+M00308	cog	0.0	0.0062959783635876	7		sharp_read_once			
+M00633	focal	0.0	0.0016583856214034	0		sharp_read_once			
+M00633	ml	0.0	0.0031098274903751	0		sharp_read_once			
+M00633	cog	0.0	1.0	4		sharp_read_once			
+M00309	focal	0.0	0.0016583856214034	0		sharp_read_once			
+M00309	ml	0.0	0.0031098274903751	0		sharp_read_once			
+M00309	cog	0.0	1.0	8		sharp_read_once			
+M00014	focal	0.0	0.20633086260642	5		sharp_read_once			
+M00014	ml	0.0	0.613846513940362	5		sharp_read_once			
+M00014	cog	0.0	1.0	10		sharp_read_once			
+M00631	focal	0.0	0.0529368403632439	1		sharp_read_once			
+M00631	ml	0.0	0.0569886088293349	1		sharp_read_once			
+M00631	cog	0.0	0.0339533007325346	7		sharp_read_once			
+M00061	focal	0.0	0.0082205759850673	1		sharp_read_once			
+M00061	ml	0.0	0.0187240616985474	1		sharp_read_once			
+M00061	cog	0.0	0.0339533007325346	5		sharp_read_once			
+M00632	focal	0.0	0.0085754721807628	0		sharp_read_once			
+M00632	ml	0.0	0.0311872406865005	1		sharp_read_once			
+M00632	cog	0.0	0.0086209119985716	2		sharp_read_once			
+M00129	focal	0.0	0.017829619052259	1		sharp_read_once			
+M00129	ml	0.0	0.0706405179124934	1		sharp_read_once			
+M00129	cog	0.0	0.363850530022177	6		sharp_read_once			
+M00550	focal	0.0	0.0055462330037261	0		sharp_read_once			
+M00550	ml	0.0	0.0175785202218778	0		sharp_read_once			
+M00550	cog	0.0	0.30047501814423	6		sharp_read_once			
+M00854	focal	0.209974673447619	0.603605346961954	2		sharp_packing			
+M00854	ml	0.914464308813328	1.0	2		sharp_packing			
+M00854	cog	0.0	1.0	9		sharp_packing			
+M00855	focal	0.0	0.2116846103534129	2		sharp_read_once			
+M00855	ml	0.13961311832618106	0.5476082122725173	2		sharp_read_once			
+M00855	cog	0.0	1.0	9		sharp_read_once			
+M00565	focal	0.0	0.0081349052652302	0		sharp_read_once			
+M00565	ml	0.0	0.0399576465987978	0		sharp_read_once			
+M00565	cog	0.0	0.009937467593441	5		sharp_read_once			
+M00549	focal	0.0	1.0	5		sharp_read_once			
+M00549	ml	0.0	1.0	5		sharp_read_once			
+M00549	cog	0.0	1.0	9		sharp_read_once			
+M00554	focal	0.5634854576345392	0.643976366646801	0		sharp_read_once			
+M00554	ml	0.903285774099049	0.947409875970428	0		sharp_read_once			
+M00554	cog	0.0	0.941362729946331	1		sharp_read_once			
+M00909	focal	0.0	0.397892779371372	3		sharp_read_once			
+M00909	ml	0.0	0.146459372984502	3		sharp_read_once			
+M00909	cog	0.0	1.0	7		sharp_read_once			
+M00012	focal	0.0	0.0212992725175044	3		sharp_read_once			
+M00012	ml	0.0	0.0795737245014828	3		sharp_read_once			
+M00012	cog	0.0	0.0504163789331031	8		sharp_read_once			
+M00740	focal	0.0	0.0050427382682469	1		sharp_read_once			
+M00740	ml	0.0	0.0147096874814122	1		sharp_read_once			
+M00740	cog	0.0	0.0982593826797801	10		sharp_read_once			
+M00532	focal	0.0	0.0074166678623912	5		sharp_disjoint_factorization			
+M00532	ml	0.0	0.0171565988520194	5		sharp_disjoint_factorization			
+M00532	cog	0.0	0.0114149205306335	13		sharp_disjoint_factorization			
+M00968	focal	0.7396377252877828	0.946965405830717	5		sharp_read_once			
+M00968	ml	0.830722370301427	0.931194013043122	5		sharp_read_once			
+M00968	cog	0.0	1.0	9		sharp_read_once			
+M00165	focal	0.0	0.0186368338065637	4		sharp_disjoint_factorization			
+M00165	ml	0.0	0.330996668723028	4		sharp_disjoint_factorization			
+M00165	cog	0.0	0.0062959783635876	17		sharp_disjoint_factorization			
+M00168	focal	0.3978267208142201	0.605816097059377	2		sharp_read_once			
+M00168	ml	0.332801756375108	0.692558783412436	2		sharp_read_once			
+M00168	cog	0.0	0.953121872087262	3		sharp_read_once			
+M00172	focal	0.0	0.136536225479275	1		sharp_read_once			
+M00172	ml	0.0	0.0319978082527603	1		sharp_read_once			
+M00172	cog	0.0	0.953121872087262	3		sharp_read_once			
+M00171	focal	0.0	0.279450416603869	6		sharp_read_once			
+M00171	ml	0.0	0.692558783412436	6		sharp_read_once			
+M00171	cog	0.0	0.953121872087262	8		sharp_read_once			
+M00170	focal	0.0	0.0701568067980342	2		sharp_read_once			
+M00170	ml	0.0	0.692558783412436	2		sharp_read_once			
+M00170	cog	0.0	0.400311195243918	2		sharp_read_once			
+M00173	focal	0.0	0.0597350551673617	7		sharp_read_once			
+M00173	ml	0.0	0.100121110119777	7		sharp_read_once			
+M00173	cog	0.0	0.790872749041947	34		sharp_read_once			
+M00376	focal	0.0	0.0008835276985082	3		sharp_read_once			
+M00376	ml	0.0	0.001034505007296	3		sharp_read_once			
+M00376	cog	0.0	0.0088448102460672	17		sharp_read_once			
+M00374	focal	0.0	2.85117058609824e-12	2		sharp_read_once			
+M00374	ml	0.0	4.17856597053821e-12	2		sharp_read_once			
+M00374	cog	0.0	0.953121872087262	21		sharp_read_once			
+M00377	focal	0.0	0.0150438268705636	4		sharp_read_once			
+M00377	ml	0.0	0.424660053620876	4		sharp_read_once			
+M00377	cog	0.0	0.0108406836470939	7		sharp_read_once			
+M00579	focal	0.0	0.0746440580185843	0		sharp_read_once			
+M00579	ml	0.0	0.0155669248744075	0		sharp_read_once			
+M00579	cog	0.0	0.944183570323628	3		sharp_read_once			
+M00620	focal	0.0	0.0051226500189827	0		sharp_read_once			
+M00620	ml	0.0	0.0231123983982945	0		sharp_read_once			
+M00620	cog	0.0	1.0	17		sharp_read_once			
+M00567	focal	0.0	0.00049277990233	1		sharp_disjoint_factorization			
+M00567	ml	0.0	0.0013449824661998	1		sharp_disjoint_factorization			
+M00567	cog	0.0	0.0006665961351435	17		sharp_disjoint_factorization			
+M00357	focal	0.0	0.00049277990233	1		sharp_disjoint_factorization			
+M00357	ml	0.0	0.0013449824661998	1		sharp_disjoint_factorization			
+M00357	cog	0.0	0.0006665961351435	15		sharp_disjoint_factorization			
+M00356	focal	0.0	0.0012313009133318	1		sharp_disjoint_factorization			
+M00356	ml	0.0	0.007402171381071	1		sharp_disjoint_factorization			
+M00356	cog	0.0	0.0018038666980224	15		sharp_disjoint_factorization			
+M00563	focal	0.0	0.0012313009133318	1		sharp_disjoint_factorization			
+M00563	ml	0.0	0.0205071703711798	1		sharp_disjoint_factorization			
+M00563	cog	0.0	0.0018038666980224	16		sharp_disjoint_factorization			
+M00358	focal	0.0	0.0053880292787166	0		sharp_read_once			
+M00358	ml	0.0	0.0039511288924804	0		sharp_read_once			
+M00358	cog	0.0	0.0327886616400127	3		sharp_read_once			
+M00608	focal	0.0	0.0120691364208026	0		sharp_read_once			
+M00608	ml	0.0	0.0211374803080284	0		sharp_read_once			
+M00608	cog	0.0	1.0	4		sharp_read_once			
+M00346	focal	0.0	0.0124903222501122	0		sharp_read_once			
+M00346	ml	0.0	0.1016242271571	0		sharp_read_once			
+M00346	cog	0.0	0.533158767915025	7		sharp_read_once			
+M00345	focal	0.0	0.175001938268174	0		sharp_read_once			
+M00345	ml	0.0	0.294470188944774	0		sharp_read_once			
+M00345	cog	0.0	1.0	7		sharp_read_once			
+M00378	focal	0.0	0.200161509294513	0		sharp_read_once			
+M00378	ml	0.0	0.152964467630521	0		sharp_read_once			
+M00378	cog	0.0	0.0146749628462185	2		sharp_read_once			
+M00935	focal	0.0	0.0402429628017287	0		sharp_read_once			
+M00935	ml	0.0	0.0122970778296616	0		sharp_read_once			
+M00935	cog	0.0	0.109613720217621	2		sharp_read_once			
+M00422	focal	0.3243745867744767	0.658481801098956	0		sharp_read_once			
+M00422	ml	0.9183735553030861	0.977663087463895	0		sharp_read_once			
+M00422	cog	0.0	0.913051050020331	1		sharp_read_once			
+M00175	focal	0.0	1.0	4		sharp_read_once			
+M00175	ml	0.0	1.0	4		sharp_read_once			
+M00175	cog	0.0	1.0	7		sharp_read_once			
+M00531	focal	0.23038398868889298	1.0	5		sharp_read_once			
+M00531	ml	0.0	1.0	5		sharp_read_once			
+M00531	cog	0.0	1.0	8		sharp_read_once			
+M00530	focal	0.0	0.11571310633267451	0		sharp_read_once			
+M00530	ml	0.0	0.5283992758703574	0		sharp_read_once			
+M00530	cog	0.0	0.732619551146215	7		sharp_read_once			
+M00529	focal	0.0	0.0261770004195526	0		sharp_read_once			
+M00529	ml	0.0	0.029338842507034	0		sharp_read_once			
+M00529	cog	0.0	0.0522921337910169	6		sharp_read_once			
+M00176	focal	0.0	0.3818091784038054	0		sharp_disjoint_factorization			
+M00176	ml	0.5948490786638958	0.851029490243142	0		sharp_disjoint_factorization			
+M00176	cog	0.0	1.0	7		sharp_disjoint_factorization			
+M00596	focal	0.0	0.0049933623307937	5		sharp_read_once			
+M00596	ml	0.0	0.0049184455891389	5		sharp_read_once			
+M00596	cog	0.0	0.933095278591694	9		sharp_read_once			
+M00163	focal	0.0	0.0006174914579362	0		sharp_read_once			
+M00163	ml	0.0	0.0012396638767103	0		sharp_read_once			
+M00163	cog	0.0	1.0	6		sharp_read_once			
+M00144	focal	0.0	0.0017938523673914	0		sharp_disjoint_factorization			
+M00144	ml	0.0	0.048619252606477	0		sharp_disjoint_factorization			
+M00144	cog	0.0	0.441628456639197	15		sharp_disjoint_factorization			
+M00145	focal	0.0	1.19628312134466e-06	0		sharp_read_once			
+M00145	ml	0.0	3.4905702851992e-09	0		sharp_read_once			
+M00145	cog	0.0	1.0	11		sharp_read_once			
+M00149	focal	0.0	0.0032376472343192	1		sharp_read_once			
+M00149	ml	0.0	0.0014620389741573	1		sharp_read_once			
+M00149	cog	0.0	1.0	5		sharp_read_once			
+M00155	focal	0.0	0.0177779113432124	0		sharp_read_once			
+M00155	ml	0.0	0.0415576815129284	0		sharp_read_once			
+M00155	cog	0.0	1.0	4		sharp_read_once			
+M00157	focal	0.0	0.0068412754022823	0		sharp_read_once			
+M00157	ml	0.0	0.0337209624800585	0		sharp_read_once			
+M00157	cog	0.0	0.0091473979688986	3		sharp_read_once			
+M00159	focal	0.0	0.0670847386781427	0		sharp_read_once			
+M00159	ml	0.0	0.0018292806749715	0		sharp_read_once			
+M00159	cog	0.0	0.131236753630639	2		sharp_read_once			
+M00088	focal	0.0	0.0024481913905693	1		sharp_read_once			
+M00088	ml	0.0	0.0106501118516033	1		sharp_read_once			
+M00088	cog	0.0	0.0007793571716056	4		sharp_read_once			
+M00094	focal	0.0	0.0280380455142186	8		sharp_read_once			
+M00094	ml	0.0	0.128565524312155	8		sharp_read_once			
+M00094	cog	0.0	1.0	10		sharp_read_once			
+M00099	focal	0.0	0.0280380455142186	10		sharp_read_once			
+M00099	ml	0.0	0.128565524312155	10		sharp_read_once			
+M00099	cog	0.0	1.0	13		sharp_read_once			
+M00048	focal	0.0	0.0601689239263665	7		sharp_disjoint_factorization			
+M00048	ml	0.0	0.0350747549506846	7		sharp_disjoint_factorization			
+M00048	cog	0.0	1.0	17		sharp_disjoint_factorization			
+M00049	focal	0.0	0.0182207687355485	2		sharp_read_once			
+M00049	ml	0.0	0.646252820806509	2		sharp_read_once			
+M00049	cog	0.0	0.0146938704711269	3		sharp_read_once			
+M00050	focal	0.0	0.0067324477630106	2		sharp_read_once			
+M00050	ml	0.0	0.789673159064752	2		sharp_read_once			
+M00050	cog	0.0	0.253430416268809	3		sharp_read_once			
+M00053	focal	0.0	1.0	3		sharp_read_once			
+M00053	ml	0.0	1.0	3		sharp_read_once			
+M00053	cog	0.0	1.0	4		sharp_read_once			
+M00958	focal	0.0	1.0	5		sharp_disjoint_factorization			
+M00958	ml	0.0	1.0	5		sharp_disjoint_factorization			
+M00958	cog	0.0	1.0	19		sharp_disjoint_factorization			
+M00959	focal	0.0	0.0313285718898248	3		sharp_read_once			
+M00959	ml	0.0	0.234434623255436	3		sharp_read_once			
+M00959	cog	0.0	1.0	17		sharp_read_once			
+M00546	focal	0.0	0.0500729540411345	4		sharp_disjoint_factorization			
+M00546	ml	0.0	0.11952258371577	4		sharp_disjoint_factorization			
+M00546	cog	0.0	0.077038528758153	17		sharp_disjoint_factorization			
+M00051	focal	0.0	0.0293431124219174	2		sharp_disjoint_factorization			
+M00051	ml	0.0	0.47041315433586434	2		sharp_disjoint_factorization			
+M00051	cog	0.0	1.0	12		sharp_disjoint_factorization			
+M00052	focal	0.0	0.907048847522722	3		sharp_read_once			
+M00052	ml	0.02713720555127619	0.911466264283926	3		sharp_read_once			
+M00052	cog	0.0	0.990282686023949	4		sharp_read_once			
+M00938	focal	0.0	0.0344139303362641	4		sharp_read_once			
+M00938	ml	0.0	0.0565557173602347	4		sharp_read_once			
+M00938	cog	0.0	0.139733654920608	5		sharp_read_once			
+M00046	focal	0.0	0.3105078654552001	1		sharp_read_once			
+M00046	ml	0.0	0.983514291269191	1		sharp_read_once			
+M00046	cog	0.0	1.0	6		sharp_read_once			
+M00020	focal	0.0	0.177598704089181	2		sharp_read_once			
+M00020	ml	0.0	0.0408304270053054	2		sharp_read_once			
+M00020	cog	0.0	1.0	6		sharp_read_once			
+M00018	focal	0.0	0.20893669463169098	0		sharp_disjoint_factorization			
+M00018	ml	0.0	0.18156272852137778	0		sharp_disjoint_factorization			
+M00018	cog	0.0	0.617624959104755	7		sharp_disjoint_factorization			
+M00033	focal	0.0	0.006143129112475	0		sharp_read_once			
+M00033	ml	0.0	0.0220558197677427	0		sharp_read_once			
+M00033	cog	0.0	0.0923591077238044	3		sharp_read_once			
+M00609	focal	0.0	0.0045083661186434	0		sharp_read_once			
+M00609	ml	0.0	0.0181508488279813	0		sharp_read_once			
+M00609	cog	0.0	0.012331649224194	4		sharp_read_once			
+M00017	focal	0.0	0.16500103886442338	3		sharp_disjoint_factorization			
+M00017	ml	0.0	0.093758040261181	3		sharp_disjoint_factorization			
+M00017	cog	0.0	0.617624959104755	10		sharp_disjoint_factorization			
+M00034	focal	0.0	0.0045083661186434	5		sharp_read_once			
+M00034	ml	0.0	0.0181293790485903	5		sharp_read_once			
+M00034	cog	0.0	0.0117610100382532	13		sharp_read_once			
+M00035	focal	0.0	0.0045083661186434	2		sharp_read_once			
+M00035	ml	0.0	0.0462617340777634	2		sharp_read_once			
+M00035	cog	0.0	0.930116824861632	5		sharp_read_once			
+M00019	focal	0.0	0.0084268920546985	0		sharp_read_once			
+M00019	ml	0.0	0.0693197504909525	0		sharp_read_once			
+M00019	cog	0.0	0.001526297173955	4		sharp_read_once			
+M00535	focal	0.0	0.0022609897655546	0		sharp_read_once			
+M00535	ml	0.14012493435852802	0.660496393093507	0		sharp_read_once			
+M00535	cog	0.0	1.0	4		sharp_read_once			
+M00570	focal	0.0	0.0084268920546985	0		sharp_read_once			
+M00570	ml	0.0	0.0693197504909525	0		sharp_read_once			
+M00570	cog	0.0	0.001526297173955	6		sharp_read_once			
+M00432	focal	0.0	0.187821108179	1		sharp_read_once			
+M00432	ml	0.0	0.62738378572153	1		sharp_read_once			
+M00432	cog	0.0	1.0	5		sharp_read_once			
+M00036	focal	0.0	0.0012724728346192	2		sharp_read_once			
+M00036	ml	0.0	0.0328624184382231	2		sharp_read_once			
+M00036	cog	0.0	1.0	13		sharp_read_once			
+M00016	focal	0.0	0.0022759477434506	0		sharp_disjoint_factorization			
+M00016	ml	0.0	0.0112802022947572	0		sharp_disjoint_factorization			
+M00016	cog	0.0	0.18526498880206	9		sharp_disjoint_factorization			
+M00525	focal	0.0	0.0071592255314175	0		sharp_read_once			
+M00525	ml	0.0	0.0360037609516447	0		sharp_read_once			
+M00525	cog	0.0	0.0923591077238044	5		sharp_read_once			
+M00526	focal	0.0	0.0232578532466498	0		sharp_disjoint_factorization			
+M00526	ml	0.0	0.18156272852137778	0		sharp_disjoint_factorization			
+M00526	cog	0.0	0.18526498880206	6		sharp_disjoint_factorization			
+M00527	focal	0.0	0.0232578532466498	0		sharp_disjoint_factorization			
+M00527	ml	0.0	0.148797323315697	0		sharp_disjoint_factorization			
+M00527	cog	0.0	0.18526498880206	6		sharp_disjoint_factorization			
+M00030	focal	0.0	0.0137904416027869	4		sharp_read_once			
+M00030	ml	0.0	0.532491218401655	4		sharp_read_once			
+M00030	cog	0.0	1.0	9		sharp_read_once			
+M00433	focal	0.0	0.0137904416027869	1		sharp_read_once			
+M00433	ml	0.0	0.537937662577124	1		sharp_read_once			
+M00433	cog	0.0	1.0	6		sharp_read_once			
+M00031	focal	0.0	0.0750515730783849	0		sharp_read_once			
+M00031	ml	0.0	0.0309643922823852	0		sharp_read_once			
+M00031	cog	0.0	1.0	6		sharp_read_once			
+M00956	focal	0.0	0.0551950005175092	0		sharp_read_once			
+M00956	ml	0.0	0.0798103335348827	0		sharp_read_once			
+M00956	cog	0.0	1.0	7		sharp_read_once			
+M00957	focal	0.0	0.0559065249509646	5		sharp_disjoint_factorization			
+M00957	ml	0.0	0.209347241432588	5		sharp_disjoint_factorization			
+M00957	cog	0.0	1.0	13		sharp_disjoint_factorization			
+M00028	focal	0.0	1.0	4		sharp_disjoint_factorization			
+M00028	ml	0.0	1.0	4		sharp_disjoint_factorization			
+M00028	cog	0.0	1.0	12		sharp_disjoint_factorization			
+M00763	focal	0.0	0.0750515730783849	0		sharp_read_once			
+M00763	ml	0.0	0.0309643922823852	0		sharp_read_once			
+M00763	cog	0.0	1.0	6		sharp_read_once			
+M00844	focal	0.0	0.497541595790314	0		sharp_read_once			
+M00844	ml	0.03578176453178816	0.453716817536301	0		sharp_read_once			
+M00844	cog	0.0	0.989441270479196	3		sharp_read_once			
+M00845	focal	0.0	0.0291898276893505	0		sharp_read_once			
+M00845	ml	0.0	0.0908691492405837	0		sharp_read_once			
+M00845	cog	0.0	0.989441270479196	6		sharp_read_once			
+M00029	focal	0.0	0.30691205623007	1		sharp_read_once			
+M00029	ml	0.0	0.453716817536301	1		sharp_read_once			
+M00029	cog	0.0	0.989441270479196	5		sharp_read_once			
+M00047	focal	0.0	0.0788741692692756	2		sharp_read_once			
+M00047	ml	0.0	0.239947664540928	2		sharp_read_once			
+M00047	cog	0.0	1.0	4		sharp_read_once			
+M00133	focal	0.0	0.0953126374943689	0		sharp_read_once			
+M00133	ml	0.0	0.0181293790485903	0		sharp_read_once			
+M00133	cog	0.0	0.163325084196882	3		sharp_read_once			
+M00026	focal	0.0	0.0031567459428951	3		sharp_disjoint_factorization			
+M00026	ml	0.0	0.0497039441001671	3		sharp_disjoint_factorization			
+M00026	cog	0.0	0.933148597170924	14		sharp_disjoint_factorization			
+M00045	focal	0.0	0.427153125520823	0		sharp_read_once			
+M00045	ml	0.0	0.172505826262856	0		sharp_read_once			
+M00045	cog	0.0	0.0062530096365947	4		sharp_read_once			
+M00022	focal	0.0	6.97768401016635e-05	2		sharp_disjoint_factorization			
+M00022	ml	0.0	0.279135194542676	2		sharp_disjoint_factorization			
+M00022	cog	0.0	0.138783090090658	10		sharp_disjoint_factorization			
+M00023	focal	0.0	1.0	4		sharp_disjoint_factorization			
+M00023	ml	0.0	1.0	4		sharp_disjoint_factorization			
+M00023	cog	0.0	1.0	11		sharp_disjoint_factorization			
+M00024	focal	0.0	1.0	4		sharp_read_once			
+M00024	ml	0.0	1.0	4		sharp_read_once			
+M00024	cog	0.0	1.0	11		sharp_read_once			
+M00025	focal	0.0	1.0	3		sharp_read_once			
+M00025	ml	0.0	1.0	3		sharp_read_once			
+M00025	cog	0.0	1.0	10		sharp_read_once			
+M00040	focal	0.0	1.0	4		sharp_read_once			
+M00040	ml	0.0	1.0	4		sharp_read_once			
+M00040	cog	0.0	1.0	8		sharp_read_once			
+M00038	focal	0.0	0.0992048653003907	2		sharp_read_once			
+M00038	ml	0.0	0.262803213762918	2		sharp_read_once			
+M00038	cog	0.0	0.1969327821119257	8		sharp_read_once			
+M00027	focal	0.0	0.0776322182407575	2		sharp_read_once			
+M00027	ml	0.0	0.177174448793989	2		sharp_read_once			
+M00027	cog	0.0	1.0	8		sharp_read_once			
+M00055	focal	0.0	0.79565439294444	12		sharp_read_once			
+M00055	ml	0.0	0.967986701520859	12		sharp_read_once			
+M00055	cog	0.0	1.0	13		sharp_read_once			
+M00072	focal	0.0	0.590464455060377	4		sharp_read_once			
+M00072	ml	0.0	0.702685312280368	4		sharp_read_once			
+M00072	cog	0.0	1.0	5		sharp_read_once			
+M00076	focal	0.0	0.0055007824899722	2		sharp_read_once			
+M00076	ml	0.0	0.0105953116213264	2		sharp_read_once			
+M00076	cog	0.0	1.0	6		sharp_read_once			
+M00077	focal	0.0	0.0194524992638844	0		sharp_read_once			
+M00077	ml	0.0	0.0424997307445731	0		sharp_read_once			
+M00077	cog	0.0	1.0	4		sharp_read_once			
+M00078	focal	0.0	0.0055007824899722	5		sharp_read_once			
+M00078	ml	0.0	0.0105953116213264	5		sharp_read_once			
+M00078	cog	0.0	1.0	10		sharp_read_once			
+M00060	focal	0.0	0.009866613901343	0		sharp_read_once			
+M00060	ml	0.0	0.0371479913709357	0		sharp_read_once			
+M00060	cog	0.0	0.0003199622276129	2		sharp_read_once			
+M00866	focal	0.0	0.0018650531402712	0		sharp_read_once			
+M00866	ml	0.0	0.0371479913709357	0		sharp_read_once			
+M00866	cog	0.0	0.0003199622276129	2		sharp_read_once			
+M00064	focal	0.0	0.427019420996423	0		sharp_disjoint_factorization			
+M00064	ml	0.0	0.206834414014086	0		sharp_disjoint_factorization			
+M00064	cog	0.0	1.0	6		sharp_disjoint_factorization			
+M00127	focal	0.0	0.0442308086447979	0		sharp_read_once			
+M00127	ml	0.0	0.063557151682013	0		sharp_read_once			
+M00127	cog	0.0	0.0193807155805233	6		sharp_read_once			
+M00895	focal	0.0	0.0096752761119579	0		sharp_read_once			
+M00895	ml	0.0	0.0321499130521529	0		sharp_read_once			
+M00895	cog	0.0	0.0193807155805233	5		sharp_read_once			
+M00896	focal	0.0	0.0462175631076515	1		sharp_read_once			
+M00896	ml	0.0	0.063557151682013	1		sharp_read_once			
+M00896	cog	0.0	0.148010760816681	5		sharp_read_once			
+M00899	focal	0.0	0.0376660561899565	0		sharp_read_once			
+M00899	ml	0.0	0.304256715480798	0		sharp_read_once			
+M00899	cog	0.0	0.0477758722972078	3		sharp_read_once			
+M00125	focal	0.0	0.026098594039835	4		sharp_disjoint_factorization			
+M00125	ml	0.0	0.106712169958582	4		sharp_disjoint_factorization			
+M00125	cog	0.0	0.0166851708173131	13		sharp_disjoint_factorization			
+M00911	focal	0.0	0.026098594039835	4		sharp_read_once			
+M00911	ml	0.0	0.106712169958582	4		sharp_read_once			
+M00911	cog	0.0	0.0166851708173131	6		sharp_read_once			
+M00916	focal	0.4540178184230239	0.471009190246845	0		sharp_read_once			
+M00916	ml	0.81605023338054	0.9061226903463	0		sharp_read_once			
+M00916	cog	0.6785183164042121	0.72207002450811	0		sharp_read_once			
+M00115	focal	0.0	0.0160213179836426	1		sharp_read_once			
+M00115	ml	0.0	0.778502841711527	1		sharp_read_once			
+M00115	cog	0.0	0.48630102079518	4		sharp_read_once			
+M00912	focal	0.0	0.115227690117637	2		sharp_read_once			
+M00912	ml	0.0	0.262803213762918	2		sharp_read_once			
+M00912	cog	0.0	0.1969327821119257	9		sharp_read_once			
+M00119	focal	0.0	0.0888104583168025	0		sharp_read_once			
+M00119	ml	0.0	0.289129401883772	0		sharp_read_once			
+M00119	cog	0.0	0.0519451565000573	1		sharp_read_once			
+M00120	focal	0.0	0.6752422253758182	2		sharp_read_once			
+M00120	ml	0.0	0.405116062376245	2		sharp_read_once			
+M00120	cog	0.0	1.0	9		sharp_read_once			
+M00914	focal	0.0	0.061965830296702	0		sharp_read_once			
+M00914	ml	0.0	0.193737593883881	0		sharp_read_once			
+M00914	cog	0.0	0.000286513417745	1		sharp_read_once			
+M00123	focal	0.0	0.0112799440176747	1		sharp_read_once			
+M00123	ml	0.0	0.672892935776663	1		sharp_read_once			
+M00123	cog	0.0	1.0	5		sharp_read_once			
+M00950	focal	0.0	0.0034249048544191	1		sharp_read_once			
+M00950	ml	0.0	0.0515447987195607	1		sharp_read_once			
+M00950	cog	0.0	0.0028386138745047	3		sharp_read_once			
+M00573	focal	0.0	0.0034249048544191	1		sharp_read_once			
+M00573	ml	0.0	0.0515447987195607	1		sharp_read_once			
+M00573	cog	0.0	0.0028386138745047	4		sharp_read_once			
+M00577	focal	0.0	0.0034249048544191	0		sharp_read_once			
+M00577	ml	0.0	0.0515447987195607	0		sharp_read_once			
+M00577	cog	0.0	0.0028386138745047	5		sharp_read_once			
+M00126	focal	0.0	0.4830664586625803	4		sharp_disjoint_factorization			
+M00126	ml	0.0	0.4767561601001816	4		sharp_disjoint_factorization			
+M00126	cog	0.0	1.0	12		sharp_disjoint_factorization			
+M00880	focal	0.0	0.49013193843910396	2		sharp_read_once			
+M00880	ml	0.0	1.0	2		sharp_read_once			
+M00880	cog	0.0	1.0	7		sharp_read_once			
+M00140	focal	0.0	0.410004475064461	2		sharp_read_once			
+M00140	ml	0.29664898744798673	0.90166955345478	2		sharp_read_once			
+M00140	cog	0.0	1.0	4		sharp_read_once			
+M00141	focal	0.29220168222921306	0.410004475064461	2		sharp_read_once			
+M00141	ml	0.23660786209130302	0.90166955345478	2		sharp_read_once			
+M00141	cog	0.0	1.0	4		sharp_read_once			
+M00846	focal	0.0	0.0088207281222657	2		sharp_disjoint_factorization			
+M00846	ml	0.0	0.309731790012876	2		sharp_disjoint_factorization			
+M00846	cog	0.0	0.0102263787122121	10		sharp_disjoint_factorization			
+M00121	focal	0.0	0.0009340744516084	0		sharp_read_once			
+M00121	ml	0.0	0.0880891481349951	0		sharp_read_once			
+M00121	cog	0.0	0.001371372867869	8		sharp_read_once			
+M00926	focal	0.0	0.0009340744516084	0		sharp_read_once			
+M00926	ml	0.0	0.0880891481349951	0		sharp_read_once			
+M00926	cog	0.0	0.001371372867869	6		sharp_read_once			
+M00847	focal	0.0	0.12762926240449	1		sharp_read_once			
+M00847	ml	0.0	0.0578370262711661	1		sharp_read_once			
+M00847	cog	0.0	1.0	4		sharp_read_once			
+M00924	focal	0.0	0.0021475740258022	1		sharp_disjoint_factorization			
+M00924	ml	0.0	0.0283509795056781	1		sharp_disjoint_factorization			
+M00924	cog	0.0	0.0222019077544713	13		sharp_disjoint_factorization			
+M00925	focal	0.0	0.0021475740258022	0		sharp_disjoint_factorization			
+M00925	ml	0.0	0.0048334150717311	0		sharp_disjoint_factorization			
+M00925	cog	0.0	0.0049635120633434	12		sharp_disjoint_factorization			
+M00836	focal	0.0	0.0038955891788797	0		sharp_read_once			
+M00836	ml	0.0	0.0144279031626271	0		sharp_read_once			
+M00836	cog	0.0	1.0	5		sharp_read_once			
+M00117	focal	0.0	0.0013151236139602	1		sharp_read_once			
+M00117	ml	0.0	0.0064107353762037	1		sharp_read_once			
+M00117	cog	0.0	0.805019193546213	9		sharp_read_once			
+M00930	focal	0.0	0.0184113364812626	0		sharp_read_once			
+M00930	ml	0.0	0.0388186689085412	0		sharp_read_once			
+M00930	cog	0.0	1.0	7		sharp_read_once			
+M00095	focal	0.0	0.0616808578054742	2		sharp_read_once			
+M00095	ml	0.0	0.118784208345753	2		sharp_read_once			
+M00095	cog	0.0	1.0	8		sharp_read_once			
+M00849	focal	0.0	0.0616808578054742	4		sharp_read_once			
+M00849	ml	0.0	0.118784208345753	4		sharp_read_once			
+M00849	cog	0.0	0.464887128787218	12		sharp_read_once			
+M00096	focal	0.0	0.0135317117714775	0		sharp_disjoint_factorization			
+M00096	ml	0.0	0.0275419219879808	0		sharp_disjoint_factorization			
+M00096	cog	0.0	0.165506647426134	5		sharp_disjoint_factorization			
+M00793	focal	0.0	0.0138427419958222	1		sharp_read_once			
+M00793	ml	0.0	0.0038223036113992	1		sharp_read_once			
+M00793	cog	0.0	1.0	4		sharp_read_once			
+M00876	focal	0.0	0.634018740749442	2		sharp_read_once			
+M00876	ml	0.0	0.164790488137393	2		sharp_read_once			
+M00876	cog	0.0	0.79392399927077	2		sharp_read_once			
+M00551	focal	0.0	0.0022245178530805	0		sharp_read_once			
+M00551	ml	0.0	0.0137030251248912	0		sharp_read_once			
+M00551	cog	0.0	1.0	4		sharp_read_once			
+M00541	focal	0.0	2.137438399141337e-05	0		sharp_read_once			
+M00541	ml	0.0	0.020345707830630097	0		sharp_read_once			
+M00541	cog	0.0	1.0	9		sharp_read_once			
+M00878	focal	0.0	0.0010528902927	0		sharp_read_once			
+M00878	ml	0.0	0.007701247657207	0		sharp_read_once			
+M00878	cog	0.0	0.0002658192404719	9		sharp_read_once			
+M00850	focal	0.0	0.0234594365901446	5		sharp_read_once			
+M00850	ml	0.0	0.052408249469139	5		sharp_read_once			
+M00850	cog	0.0	0.0354308396980934	6		sharp_read_once			
+M00611	focal	0.0	0.0006191377882561246	4		sharp_disjoint_factorization			
+M00611	ml	0.0	0.0013937464726876	4		sharp_disjoint_factorization			
+M00611	cog	0.0	0.0062959783635876	29		sharp_disjoint_factorization			
+M00612	focal	0.0	0.0186368338065637	4		sharp_disjoint_factorization			
+M00612	ml	0.0	0.105915727051537	4		sharp_disjoint_factorization			
+M00612	cog	0.0	0.0062959783635876	19		sharp_disjoint_factorization			
+M00613	focal	0.0	0.0008835276985082	3		sharp_read_once			
+M00613	ml	0.0	0.001034505007296	3		sharp_read_once			
+M00613	cog	0.0	0.0088448102460672	19		sharp_read_once			
+M00614	focal	0.0	1.60509175408359e-07	9		sharp_read_once			
+M00614	ml	0.0	6.60118440699955e-06	9		sharp_read_once			
+M00614	cog	0.0	3.84557020654216e-07	37		sharp_read_once			
+M00617	focal	0.0	0.0012313009133318	1		sharp_packing			
+M00617	ml	0.0	0.0205071703711798	1		sharp_packing			
+M00617	cog	0.0	0.0018038666980224	27		sharp_packing			
+M00618	focal	0.0	0.0150438268705636	4		sharp_read_once			
+M00618	ml	0.0	0.0155669248744075	4		sharp_read_once			
+M00618	cog	0.0	0.0108406836470939	10		sharp_read_once			
+M00615	focal	0.0	0.1146372291616693	5		sharp_read_once			
+M00615	ml	0.0	0.6549550767753665	5		sharp_read_once			
+M00615	cog	0.0	1.0	12		sharp_read_once			
+M00616	focal	0.0	0.0073522056738069	1		sharp_disjoint_factorization			
+M00616	ml	0.0	0.0873856873600835	1		sharp_disjoint_factorization			
+M00616	cog	0.0	0.0194298036202613	9		sharp_disjoint_factorization			
+ATP_core	focal	0.7263657303628781	0.821318579183154	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K02117"",""K02118"",""K02123"",""K02124""]"
+ATP_core	ml	0.0	0.112002653489133	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K02117"",""K02118"",""K02123"",""K02124""]"
+ATP_core	cog	0.0	0.841234052672202	1	unresolved:K02124	sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""COG1155"",""COG1156"",""COG1269"",""unresolved:K02124""]"
+ATP_either	focal	0.0	0.073926014080425	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""OR"",[""AND"",""K02117"",""K02118"",""K02119"",""K02120"",""K02121"",""K02122"",""K02107"",""K02123"",""K02124""],[""AND"",""K02111"",""K02112"",""K02113"",""K02114"",""K02115"",""K02108"",""K02109"",""K02110""]]"
+ATP_either	ml	0.0	0.03555024315503	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""OR"",[""AND"",""K02117"",""K02118"",""K02119"",""K02120"",""K02121"",""K02122"",""K02107"",""K02123"",""K02124""],[""AND"",""K02111"",""K02112"",""K02113"",""K02114"",""K02115"",""K02108"",""K02109"",""K02110""]]"
+ATP_either	cog	0.0	0.1403841515995376	5	unresolved:K02110,unresolved:K02111,unresolved:K02113,unresolved:K02121,unresolved:K02124	sharp_read_once	recursive Frechet	recursive Frechet	"[""OR"",[""AND"",""COG1155"",""COG1156"",""COG1527"",""COG1394"",""unresolved:K02121"",""COG1436"",""COG2811"",""COG1269"",""unresolved:K02124""],[""AND"",""unresolved:K02111"",""COG0055"",""unresolved:K02113"",""COG0355"",""COG0224"",""COG0356"",""COG0711"",""unresolved:K02110""]]"
+H2_named	focal	0.8226293961120161	1.0	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""OR"",[""AND"",""K06281"",""K06282""],[""AND"",""K14126"",""K14127"",""K14128""]]"
+H2_named	ml	0.923488185341625	1.0	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""OR"",[""AND"",""K06281"",""K06282""],[""AND"",""K14126"",""K14127"",""K14128""]]"
+H2_named	cog	0.0	1.0	4	unresolved:K06281,unresolved:K06282,unresolved:K14126,unresolved:K14128	sharp_read_once	recursive Frechet	recursive Frechet	"[""OR"",[""AND"",""unresolved:K06281"",""unresolved:K06282""],[""AND"",""unresolved:K14126"",""COG1908"",""unresolved:K14128""]]"
+Hyp_named	focal	0.7029124677234808	0.873582823409684	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K04653"",""K04654"",""K04655"",""K04656""]"
+Hyp_named	ml	0.733260042424718	0.871974912548145	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K04653"",""K04654"",""K04655"",""K04656""]"
+Hyp_named	cog	0.5220230741211118	0.760388751754041	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""COG0298"",""COG0409"",""COG0309"",""COG0068""]"
+Ech	focal	0.0	0.0181879978989481	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K14086"",""K14087"",""K14088"",""K14089"",""K14090"",""K14091""]"
+Ech	ml	0.0	0.0249957753800666	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K14086"",""K14087"",""K14088"",""K14089"",""K14090"",""K14091""]"
+Ech	cog	0.0	1.0	6	unresolved:K14086,unresolved:K14087,unresolved:K14088,unresolved:K14089,unresolved:K14090,unresolved:K14091	sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""unresolved:K14086"",""unresolved:K14087"",""unresolved:K14088"",""unresolved:K14089"",""unresolved:K14090"",""unresolved:K14091""]"
+Rnf	focal	0.0	0.0156283882662473	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K03612"",""K03613"",""K03614"",""K03615"",""K03616"",""K03617""]"
+Rnf	ml	0.0	0.139257271470684	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K03612"",""K03613"",""K03614"",""K03615"",""K03616"",""K03617""]"
+Rnf	cog	0.0	0.141999989827316	3	unresolved:K03612,unresolved:K03613,unresolved:K03614	sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""unresolved:K03612"",""unresolved:K03613"",""unresolved:K03614"",""COG4656"",""COG2878"",""COG4657""]"
+H2_mature_named	focal	0.525541863835497	0.873582823409684	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",[""OR"",[""AND"",""K06281"",""K06282""],[""AND"",""K14126"",""K14127"",""K14128""]],""K04653"",""K04654"",""K04655"",""K04656""]"
+H2_mature_named	ml	0.656748227766343	0.871974912548145	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",[""OR"",[""AND"",""K06281"",""K06282""],[""AND"",""K14126"",""K14127"",""K14128""]],""K04653"",""K04654"",""K04655"",""K04656""]"
+H2_mature_named	cog	0.0	0.760388751754041	4	unresolved:K06281,unresolved:K06282,unresolved:K14126,unresolved:K14128	sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",[""OR"",[""AND"",""unresolved:K06281"",""unresolved:K06282""],[""AND"",""unresolved:K14126"",""COG1908"",""unresolved:K14128""]],""COG0298"",""COG0409"",""COG0309"",""COG0068""]"
+WLP_bact_subset	focal	0.0	0.0150438268705636	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K00198"",""K01938"",""K01491"",""K00297"",""K15023"",""K14138"",""K00197"",""K00194""]"
+WLP_bact_subset	ml	0.0	0.424660053620876	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K00198"",""K01938"",""K01491"",""K00297"",""K15023"",""K14138"",""K00197"",""K00194""]"
+WLP_bact_subset	cog	0.0	0.0108406836470939	3	unresolved:K00198,unresolved:K01938,unresolved:K14138	sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""unresolved:K00198"",""unresolved:K01938"",""COG0190"",""COG0685"",""COG1410"",""unresolved:K14138"",""COG1456"",""COG2069""]"
+WLP_arch_methyl	focal	0.0	0.0859172895407938	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K00200"",""K00201"",""K00202"",""K00203"",""K00672"",""K01499"",""K00320"",[""OR"",""K00205"",""K11260"",""K00204""],[""OR"",""K00319"",""K13942"",""K10714""]]"
+WLP_arch_methyl	ml	0.0	0.0955870657662422	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K00200"",""K00201"",""K00202"",""K00203"",""K00672"",""K01499"",""K00320"",[""OR"",""K00205"",""K11260"",""K00204""],[""OR"",""K00319"",""K13942"",""K10714""]]"
+WLP_arch_methyl	cog	0.0	0.23062230170902	6	unresolved:K00202,unresolved:K00204,unresolved:K00205,unresolved:K00320,unresolved:K10714,unresolved:K11260	sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""COG1229"",""COG1029"",""unresolved:K00202"",""COG1153"",""COG2037"",""COG3252"",""unresolved:K00320"",[""OR"",""unresolved:K00205"",""unresolved:K11260"",""unresolved:K00204""],[""OR"",""COG1927"",""COG4007"",""unresolved:K10714""]]"
+WLP_either	focal	0.0	0.10096111641135741	0		sharp_packing	TOTAL:1	K00672:1;K14138:1	"[""OR"",[""AND"",""K00198"",""K01938"",""K01491"",""K00297"",""K15023"",""K14138"",""K00197"",""K00194""],[""AND"",""K00192"",""K00195"",""K00193"",""K00197"",""K00194"",""K00200"",""K00201"",""K00202"",""K00203"",""K00672"",""K01499"",""K00320"",[""OR"",""K00205"",""K11260"",""K00204""],[""OR"",""K00319"",""K13942"",""K10714""]]]"
+WLP_either	ml	0.0	0.5202471193871182	0		sharp_packing	TOTAL:1	K00672:1;K01491:1	"[""OR"",[""AND"",""K00198"",""K01938"",""K01491"",""K00297"",""K15023"",""K14138"",""K00197"",""K00194""],[""AND"",""K00192"",""K00195"",""K00193"",""K00197"",""K00194"",""K00200"",""K00201"",""K00202"",""K00203"",""K00672"",""K01499"",""K00320"",[""OR"",""K00205"",""K11260"",""K00204""],[""OR"",""K00319"",""K13942"",""K10714""]]]"
+WLP_either	cog	0.0	0.2414629853561139	10	unresolved:K00193,unresolved:K00198,unresolved:K00202,unresolved:K00204,unresolved:K00205,unresolved:K00320,unresolved:K01938,unresolved:K10714,unresolved:K11260,unresolved:K14138	sharp_packing	TOTAL:1	COG0190:1;COG2037:1	"[""OR"",[""AND"",""unresolved:K00198"",""unresolved:K01938"",""COG0190"",""COG0685"",""COG1410"",""unresolved:K14138"",""COG1456"",""COG2069""],[""AND"",""COG1152"",""COG1880"",""unresolved:K00193"",""COG1456"",""COG2069"",""COG1229"",""COG1029"",""unresolved:K00202"",""COG1153"",""COG2037"",""COG3252"",""unresolved:K00320"",[""OR"",""unresolved:K00205"",""unresolved:K11260"",""unresolved:K00204""],[""OR"",""COG1927"",""COG4007"",""unresolved:K10714""]]]"
+PPP_either	focal	0.6420442350654529	0.7155291380590297	2		sharp_packing			
+PPP_either	ml	0.138592444516637	1.0	2		sharp_packing			
+PPP_either	cog	0.0	0.8985485968074676	14		sharp_packing			
+Glycolysis_or_gluconeogenesis	focal	0.0	0.08204332547721051	7		sharp_packing			
+Glycolysis_or_gluconeogenesis	ml	0.0	0.35367023733508274	7		sharp_packing			
+Glycolysis_or_gluconeogenesis	cog	0.0	0.934946295314672	29		sharp_packing			
+Autotrophy_proxy	focal	0.0	0.10096111641135741	0		sharp_disjoint_factorization	factored:['sharp_packing', 'sharp_read_once']	factored:['sharp_packing', 'sharp_read_once']	"[""AND"",[""OR"",[""AND"",""K00198"",""K01938"",""K01491"",""K00297"",""K15023"",""K14138"",""K00197"",""K00194""],[""AND"",""K00192"",""K00195"",""K00193"",""K00197"",""K00194"",""K00200"",""K00201"",""K00202"",""K00203"",""K00672"",""K01499"",""K00320"",[""OR"",""K00205"",""K11260"",""K00204""],[""OR"",""K00319"",""K13942"",""K10714""]]],[""OR"",[""AND"",""K06281"",""K06282""],[""AND"",""K14126"",""K14127"",""K14128""]]]"
+Autotrophy_proxy	ml	0.0	0.5202471193871182	0		sharp_disjoint_factorization	factored:['sharp_packing', 'sharp_read_once']	factored:['sharp_packing', 'sharp_read_once']	"[""AND"",[""OR"",[""AND"",""K00198"",""K01938"",""K01491"",""K00297"",""K15023"",""K14138"",""K00197"",""K00194""],[""AND"",""K00192"",""K00195"",""K00193"",""K00197"",""K00194"",""K00200"",""K00201"",""K00202"",""K00203"",""K00672"",""K01499"",""K00320"",[""OR"",""K00205"",""K11260"",""K00204""],[""OR"",""K00319"",""K13942"",""K10714""]]],[""OR"",[""AND"",""K06281"",""K06282""],[""AND"",""K14126"",""K14127"",""K14128""]]]"
+Autotrophy_proxy	cog	0.0	0.2414629853561139	14	unresolved:K00193,unresolved:K00198,unresolved:K00202,unresolved:K00204,unresolved:K00205,unresolved:K00320,unresolved:K01938,unresolved:K06281,unresolved:K06282,unresolved:K10714,unresolved:K11260,unresolved:K14126,unresolved:K14128,unresolved:K14138	sharp_disjoint_factorization	factored:['sharp_packing', 'sharp_read_once']	factored:['sharp_packing', 'sharp_read_once']	"[""AND"",[""OR"",[""AND"",""unresolved:K00198"",""unresolved:K01938"",""COG0190"",""COG0685"",""COG1410"",""unresolved:K14138"",""COG1456"",""COG2069""],[""AND"",""COG1152"",""COG1880"",""unresolved:K00193"",""COG1456"",""COG2069"",""COG1229"",""COG1029"",""unresolved:K00202"",""COG1153"",""COG2037"",""COG3252"",""unresolved:K00320"",[""OR"",""unresolved:K00205"",""unresolved:K11260"",""unresolved:K00204""],[""OR"",""COG1927"",""COG4007"",""unresolved:K10714""]]],[""OR"",[""AND"",""unresolved:K06281"",""unresolved:K06282""],[""AND"",""unresolved:K14126"",""COG1908"",""unresolved:K14128""]]]"
+N_assim	focal	0.23038398868889298	0.5347827863375	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K00367"",""K00366""]"
+N_assim	ml	0.0	0.044104820523361	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K00367"",""K00366""]"
+N_assim	cog	0.0	1.0	2	unresolved:K00366,unresolved:K00367	sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""unresolved:K00367"",""unresolved:K00366""]"
+S_assim_named	focal	0.1768854052834139	0.56283162406027	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",[""OR"",""K00957"",""K00958""],""K00390"",""K00392""]"
+S_assim_named	ml	0.6893031130161598	0.851029490243142	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",[""OR"",""K00957"",""K00958""],""K00390"",""K00392""]"
+S_assim_named	cog	0.0	1.0	3	unresolved:K00390,unresolved:K00392,unresolved:K00957	sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",[""OR"",""unresolved:K00957"",""COG2046""],""unresolved:K00390"",""unresolved:K00392""]"
+Purine_benchmark	focal	0.0	0.07838969266191499	9		sharp_packing			
+Purine_benchmark	ml	0.0	0.6813275757571937	9		sharp_packing			
+Purine_benchmark	cog	0.0	1.0	19		sharp_packing			
+Pyrimidine_benchmark	focal	0.0	0.9363919599446394	5		sharp_disjoint_factorization			
+Pyrimidine_benchmark	ml	0.02713720555127619	1.0	5		sharp_disjoint_factorization			
+Pyrimidine_benchmark	cog	0.0	1.0	16		sharp_disjoint_factorization			
+Thymidine_named	focal	0.984749268943887	1.0	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""OR"",""K00560"",""K03465""]"
+Thymidine_named	ml	0.921292120128717	1.0	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""OR"",""K00560"",""K03465""]"
+Thymidine_named	cog	0.997917036204286	1.0	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""OR"",""COG0207"",""COG1351""]"
+Lipid_named	focal	0.917854971406179	0.958608892878584	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K00803"",[""OR"",""K00096"",""K00057"",""K00111""]]"
+Lipid_named	ml	0.957555567017546	0.992771392135084	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K00803"",[""OR"",""K00096"",""K00057"",""K00111""]]"
+Lipid_named	cog	0.0	1.0	4	unresolved:K00057,unresolved:K00096,unresolved:K00111,unresolved:K00803	sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""unresolved:K00803"",[""OR"",""unresolved:K00096"",""unresolved:K00057"",""unresolved:K00111""]]"
+Mevalonate_named	focal	0.0	0.509241533412206	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K01641"",[""OR"",""K00021"",""K00054""],""K00869"",""K09128""]"
+Mevalonate_named	ml	0.0	0.16291148198944	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K01641"",[""OR"",""K00021"",""K00054""],""K00869"",""K09128""]"
+Mevalonate_named	cog	0.0	0.974869339232381	4	unresolved:K00021,unresolved:K00054,unresolved:K00869,unresolved:K01641	sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""unresolved:K01641"",[""OR"",""unresolved:K00021"",""unresolved:K00054""],""unresolved:K00869"",""COG1786""]"
+PG_named	focal	0.716170865376714	0.753320549773669	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K01000"",""K01924""]"
+PG_named	ml	0.007601045353000879	0.0757655444106068	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K01000"",""K01924""]"
+PG_named	cog	0.0	1.0	2	unresolved:K01000,unresolved:K01924	sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""unresolved:K01000"",""unresolved:K01924""]"
+MreB	focal	0.905386758049735	0.905386758049735	0		sharp_read_once	recursive Frechet	recursive Frechet	"""K03569"""
+MreB	ml	0.989608196846484	0.989608196846484	0		sharp_read_once	recursive Frechet	recursive Frechet	"""K03569"""
+MreB	cog	0.0	1.0	1	unresolved:K03569	sharp_read_once	recursive Frechet	recursive Frechet	"""unresolved:K03569"""
+Sec_named	focal	0.0	0.1913068268725886	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K03070"",""K03076"",[""OR"",""K03073"",""K07342""]]"
+Sec_named	ml	0.5663750706429691	0.7673614654674329	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K03070"",""K03076"",[""OR"",""K03073"",""K07342""]]"
+Sec_named	cog	0.0	0.0835180379958389	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""COG0653"",""COG0201"",[""OR"",""COG0690"",""COG2443""]]"
+AA_named	focal	0.0	0.435126222280342	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K01887"",""K01893"",[""OR"",""K01880"",[""AND"",""K01878"",""K01879""]],""K01870"",""K01869"",[""OR"",""K04566"",""K04567""],""K01889"",""K01890"",""K01867"",""K01866"",""K01873""]"
+AA_named	ml	0.0	0.197346600489064	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K01887"",""K01893"",[""OR"",""K01880"",[""AND"",""K01878"",""K01879""]],""K01870"",""K01869"",[""OR"",""K04566"",""K04567""],""K01889"",""K01890"",""K01867"",""K01866"",""K01873""]"
+AA_named	cog	0.0	0.55672624829099	2	unresolved:K01889,unresolved:K01893	sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""COG0018"",""unresolved:K01893"",[""OR"",""COG0423"",[""AND"",""COG0752"",""COG0751""]],""COG0060"",""COG0495"",[""OR"",""COG1384"",""COG1190""],""unresolved:K01889"",""COG0072"",""COG0180"",""COG0162"",""COG0525""]"
+Replication_named	focal	0.826549650708926	0.836025904531937	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",[""OR"",""K02335"",""K02322"",""K02319"",""K02323""],""K10747""]"
+Replication_named	ml	0.914946827485462	0.92163391736948	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",[""OR"",""K02335"",""K02322"",""K02319"",""K02323""],""K10747""]"
+Replication_named	cog	0.0	1.0	3	unresolved:K02319,unresolved:K02335,unresolved:K10747	sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",[""OR"",""unresolved:K02335"",""COG1933"",""unresolved:K02319"",""COG1311""],""unresolved:K10747""]"
+Transcription_named	focal	0.2584290762600301	0.766018853214618	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",[""OR"",""K03043"",""K13798"",[""AND"",""K03044"",""K03045""]],[""OR"",""K03046"",""K03041""]]"
+Transcription_named	ml	0.28635643222152796	0.498934760204922	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",[""OR"",""K03043"",""K13798"",[""AND"",""K03044"",""K03045""]],[""OR"",""K03046"",""K03041""]]"
+Transcription_named	cog	0.0	1.0	6	unresolved:K03041,unresolved:K03043,unresolved:K03044,unresolved:K03045,unresolved:K03046,unresolved:K13798	sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",[""OR"",""unresolved:K03043"",""unresolved:K13798"",[""AND"",""unresolved:K03044"",""unresolved:K03045""]],[""OR"",""unresolved:K03046"",""unresolved:K03041""]]"
+Repair_named	focal	0.88340455697191	0.88340455697191	0		sharp_read_once	recursive Frechet	recursive Frechet	"""K03716"""
+Repair_named	ml	0.991877110627922	0.991877110627922	0		sharp_read_once	recursive Frechet	recursive Frechet	"""K03716"""
+Repair_named	cog	0.0	1.0	1	unresolved:K03716	sharp_read_once	recursive Frechet	recursive Frechet	"""unresolved:K03716"""
+Reverse_gyrase	focal	0.969086490511468	0.969086490511468	0		sharp_read_once	recursive Frechet	recursive Frechet	"""K03170"""
+Reverse_gyrase	ml	0.556998345624436	0.556998345624436	0		sharp_read_once	recursive Frechet	recursive Frechet	"""K03170"""
+Reverse_gyrase	cog	0.987533262949652	0.987533262949652	0		sharp_read_once	recursive Frechet	recursive Frechet	"""COG1110"""
+Cas_effector_named	focal	0.8880045829604919	0.945415090160705	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K19091"",[""OR"",""K07016"",""K19076""],[""OR"",""K07061"",""K09002"",""K19075"",""K19115"",""K19140""]]"
+Cas_effector_named	ml	0.9132048342061281	0.959173147723849	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K19091"",[""OR"",""K07016"",""K19076""],[""OR"",""K07061"",""K09002"",""K19075"",""K19115"",""K19140""]]"
+Cas_effector_named	cog	0.0	0.951577821601243	2	unresolved:K07016,unresolved:K19076	sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""COG1583"",[""OR"",""unresolved:K07016"",""unresolved:K19076""],[""OR"",""COG1367"",""COG1337"",""COG1857"",""COG3649"",""COG1332""]]"
+Cas_adaptation	focal	0.0	0.168273554523221	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K15342"",""K09951""]"
+Cas_adaptation	ml	0.70609984584426	0.776162772597838	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K15342"",""K09951""]"
+Cas_adaptation	cog	0.38549433765157204	0.660468559675764	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""COG1518"",""COG1343""]"
+Cas_Csm	focal	0.3575706470170399	0.799827590524774	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K19091"",""K07016"",""K19138"",""K09002"",""K19139"",""K19140""]"
+Cas_Csm	ml	0.43458621488251836	0.810863646344676	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K19091"",""K07016"",""K19138"",""K09002"",""K19139"",""K19140""]"
+Cas_Csm	cog	0.0	0.791672311935991	1	unresolved:K07016	sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""COG1583"",""unresolved:K07016"",""COG1421"",""COG1337"",""COG1567"",""COG1332""]"
+Cas_Cmr	focal	0.0	0.102517110905099	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K19091"",""K19076"",""K07061"",""K09127"",""K09000"",""K19141"",""K19142""]"
+Cas_Cmr	ml	0.5461069674621104	0.839422098499101	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K19091"",""K19076"",""K07061"",""K09127"",""K09000"",""K19141"",""K19142""]"
+Cas_Cmr	cog	0.0	0.105373181526724	1	unresolved:K19076	sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""COG1583"",""unresolved:K19076"",""COG1367"",""COG1769"",""COG1336"",""COG3337"",""COG1604""]"
+NirBD	focal	0.0	0.0839636164877667	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K00362"",""K00363""]"
+NirBD	ml	0.38793802316234394	0.465008570180062	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K00362"",""K00363""]"
+NirBD	cog	0.0	1.0	2	unresolved:K00362,unresolved:K00363	sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""unresolved:K00362"",""unresolved:K00363""]"
+ATP_F	focal	0.0	0.0068412754022823	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K02111"",""K02112"",""K02113"",""K02114"",""K02115"",""K02108"",""K02109"",""K02110""]"
+ATP_F	ml	0.0	0.0337209624800585	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K02111"",""K02112"",""K02113"",""K02114"",""K02115"",""K02108"",""K02109"",""K02110""]"
+ATP_F	cog	0.0	0.0091473979688986	3	unresolved:K02110,unresolved:K02111,unresolved:K02113	sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""unresolved:K02111"",""COG0055"",""unresolved:K02113"",""COG0355"",""COG0224"",""COG0356"",""COG0711"",""unresolved:K02110""]"
+ATP_V	focal	0.0	0.0670847386781427	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K02117"",""K02118"",""K02119"",""K02120"",""K02121"",""K02122"",""K02107"",""K02123"",""K02124""]"
+ATP_V	ml	0.0	0.0018292806749715	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K02117"",""K02118"",""K02119"",""K02120"",""K02121"",""K02122"",""K02107"",""K02123"",""K02124""]"
+ATP_V	cog	0.0	0.131236753630639	2	unresolved:K02121,unresolved:K02124	sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""COG1155"",""COG1156"",""COG1527"",""COG1394"",""unresolved:K02121"",""COG1436"",""COG2811"",""COG1269"",""unresolved:K02124""]"
+WLP_arch_carbonyl	focal	0.3243745867744767	0.658481801098956	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K00192"",""K00195"",""K00193"",""K00197"",""K00194""]"
+WLP_arch_carbonyl	ml	0.9183735553030861	0.977663087463895	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""K00192"",""K00195"",""K00193"",""K00197"",""K00194""]"
+WLP_arch_carbonyl	cog	0.0	0.913051050020331	1	unresolved:K00193	sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""COG1152"",""COG1880"",""unresolved:K00193"",""COG1456"",""COG2069""]"
+Acetate_kinase	focal	0.0	0.0746440580185843	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",[""OR"",""K00625"",""K13788"",""K15024""],""K00925""]"
+Acetate_kinase	ml	0.0	0.0155669248744075	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",[""OR"",""K00625"",""K13788"",""K15024""],""K00925""]"
+Acetate_kinase	cog	0.0	0.944183570323628	3	unresolved:K00625,unresolved:K13788,unresolved:K15024	sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",[""OR"",""unresolved:K00625"",""unresolved:K13788"",""unresolved:K15024""],""COG0282""]"
+GlyRS	focal	0.855878345882375	1.0	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""OR"",""K01880"",[""AND"",""K01878"",""K01879""]]"
+GlyRS	ml	0.882918219276928	1.0	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""OR"",""K01880"",[""AND"",""K01878"",""K01879""]]"
+GlyRS	cog	0.865675257080476	1.0	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""OR"",""COG0423"",[""AND"",""COG0752"",""COG0751""]]"
+COG_hydrogenase	cog_analog	0.96353596149892	0.96353596149892	0		sharp_read_once	recursive Frechet	recursive Frechet	"""COG0374"""
+COG_cas_adaptation	cog_analog	0.38549433765157204	0.660468559675764	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""COG1518"",""COG1343""]"
+COG_spore_lyase	cog_analog	0.39319543192818	0.39319543192818	0		sharp_read_once	recursive Frechet	recursive Frechet	"""COG1533"""
+COG_ATP_core	cog_analog	0.0	0.013409400369114	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""COG1155"",""COG1156"",""COG1269"",""COG0636""]"
+COG_carbonyl	cog_analog	0.6537188545769226	0.857114318833167	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""COG1152"",""COG1614"",""COG2069"",""COG1880"",""COG1456""]"
+COG_Phe	cog_analog	0.6771218205154099	0.68114809208715	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""COG0016"",""COG0072""]"
+COG_Ftr	cog_analog	0.23062230170902	0.23062230170902	0		sharp_read_once	recursive Frechet	recursive Frechet	"""COG2037"""
+COG_reverse_gyrase	cog_analog	0.987533262949652	0.987533262949652	0		sharp_read_once	recursive Frechet	recursive Frechet	"""COG1110"""
+COG_Ack_Pta	cog_analog	0.012362147447721572	0.0681785771240935	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""COG0282"",""COG0280""]"
+COG_Sec_core	cog_analog	0.0	0.0028718313570243	0		sharp_read_once	recursive Frechet	recursive Frechet	"[""AND"",""COG0653"",""COG0201"",""COG0690""]"
+Organism_A_named	focal	0.0	0.658481801098956	0		sharp_read_once			
+Organism_A_named	ml	0.0	0.112002653489133	0		sharp_read_once			
+Organism_A_named	cog	0.0	0.841234052672202	21		sharp_read_once			
+Organism_B_explicit_reference	focal	0.0	0.08204332547721051	7		sharp_disjoint_factorization			
+Organism_B_explicit_reference	ml	0.0	0.044104820523361	7		sharp_disjoint_factorization			
+Organism_B_explicit_reference	cog	0.0	0.0835180379958389	66		sharp_disjoint_factorization			
+Organism_C_ecology_reference	focal	0.0	0.0338163861651954	7		sharp_disjoint_factorization			
+Organism_C_ecology_reference	ml	0.0	0.0155669248744075	7		sharp_disjoint_factorization			
+Organism_C_ecology_reference	cog	0.0	0.0835180379958389	82		sharp_disjoint_factorization			
+Organism_permissive_core	focal	0.0	0.10096111641135741	0		sharp_disjoint_factorization			
+Organism_permissive_core	ml	0.0	0.498934760204922	0		sharp_disjoint_factorization			
+Organism_permissive_core	cog	0.0	0.2414629853561139	28		sharp_disjoint_factorization			

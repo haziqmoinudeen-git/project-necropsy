@@ -1,0 +1,9 @@
+architecture	method	lower	upper	calculation	unknown
+ADP_forming_ACD	constrained_median	0.5148306359221322	1.0	sharp_read_once	K24012
+Either_acetate_reaction	constrained_median	0.5148306359221322	1.0	sharp_read_once	K24012
+WLP_plus_either_acetate	constrained_median	0.0	0.10096111641135741	sharp_disjoint_factorization	K24012
+WLP_plus_either_acetate_plus_Rnf_or_Ech	constrained_median	0.0	0.0338163861651954	sharp_disjoint_factorization	K24012
+ADP_forming_ACD	ML_median	0.8844511772428358	1.0	sharp_read_once	K24012
+Either_acetate_reaction	ML_median	0.8844511772428358	1.0	sharp_read_once	K24012
+WLP_plus_either_acetate	ML_median	0.0	0.5202471193871182	sharp_disjoint_factorization	K24012
+WLP_plus_either_acetate_plus_Rnf_or_Ech	ML_median	0.0	0.1642530468507506	sharp_disjoint_factorization	K24012

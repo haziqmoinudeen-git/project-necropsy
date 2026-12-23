@@ -1,0 +1,10 @@
+name: project-necropsy
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - r-base=4.4.2
+  - curl
+  - pip
+  - pip:
+      - -r requirements.txt

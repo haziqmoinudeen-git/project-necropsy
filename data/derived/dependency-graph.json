@@ -1,0 +1,1511 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {
+    "node_default": {},
+    "edge_default": {}
+  },
+  "nodes": [
+    {
+      "group": "dating",
+      "label": "Five paralogue alignments",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "five DNA-encoded protein families",
+      "validation_weakness": "deposited; curation and fixed homolog selection",
+      "uncertainty": "input selection or empirical uncertainty",
+      "rule": "INPUT",
+      "input_dependencies": "",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "seq"
+    },
+    {
+      "group": "dating",
+      "label": "Dating taxon selection",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "246 tips",
+      "validation_weakness": "fixed curated taxa; missing sequences",
+      "uncertainty": "input selection or empirical uncertainty",
+      "rule": "INPUT",
+      "input_dependencies": "",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "dating_taxa"
+    },
+    {
+      "group": "dating",
+      "label": "Fixed duplication topology",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "tree and equality classes",
+      "validation_weakness": "fixed consensus; topology uncertainty",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "seq:empirical,dating_taxa:empirical",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "dating_topology"
+    },
+    {
+      "group": "dating",
+      "label": "Substitution model",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "LG+F+G4 and sensitivity mixture",
+      "validation_weakness": "direct validation in Phase V; model fixed",
+      "uncertainty": "input selection or empirical uncertainty",
+      "rule": "INPUT",
+      "input_dependencies": "",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "submodel"
+    },
+    {
+      "group": "dating",
+      "label": "Branch lengths, gradient, Hessian",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "BV blocks",
+      "validation_weakness": "matrix audit; invariant failures",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "seq:computational,dating_topology:computational,submodel:statistical",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "bl"
+    },
+    {
+      "group": "dating",
+      "label": "Geological evidence",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "13 calibrations",
+      "validation_weakness": "published SI; geological interpretation",
+      "uncertainty": "input selection or empirical uncertainty",
+      "rule": "INPUT",
+      "input_dependencies": "",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "geology"
+    },
+    {
+      "group": "dating",
+      "label": "Duplication maximum",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "4.52 Ga",
+      "validation_weakness": "hard implementation; boundary dependence",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "geology:empirical",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "ceiling"
+    },
+    {
+      "group": "dating",
+      "label": "Nominal node calibration densities",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "hard/soft uniform bounds",
+      "validation_weakness": "SI and controls; lower/upper discrepancies",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "geology:empirical,ceiling:mathematical",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "nominal"
+    },
+    {
+      "group": "dating",
+      "label": "Cross-brace equalities/order",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "124 independent ages",
+      "validation_weakness": "equality mapping verified",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "dating_topology:mathematical",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "crossbrace"
+    },
+    {
+      "group": "dating",
+      "label": "Effective joint time prior",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "p(T), geometry",
+      "validation_weakness": "historical sampling verified; concentration",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "nominal:mathematical,crossbrace:mathematical",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "effective"
+    },
+    {
+      "group": "dating",
+      "label": "Molecular tree height",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "3.665453 substitutions/site",
+      "validation_weakness": "recovered R script; same scale data",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "seq:empirical,dating_topology:computational",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "rate_height"
+    },
+    {
+      "group": "dating",
+      "label": "Rate hierarchy",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "Gamma mean .8",
+      "validation_weakness": "empirical-Bayes conditioning; scale phrase",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "rate_height:mathematical,ceiling:mathematical",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "rate"
+    },
+    {
+      "group": "dating",
+      "label": "Relaxed-clock densities",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "ILN/GBM",
+      "validation_weakness": "model sensitivity; lineage-rate uncertainty",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "rate:statistical",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "clock"
+    },
+    {
+      "group": "dating",
+      "label": "Approximate molecular score",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "Taylor likelihood",
+      "validation_weakness": "verified failures; corrected inference pending",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "bl:computational",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "surrogate"
+    },
+    {
+      "group": "dating",
+      "label": "Posterior chronological inference",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "approximate posterior ages",
+      "validation_weakness": "archived 64 chains; exact correction pending",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "effective:statistical,clock:statistical,surrogate:computational",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "chronology"
+    },
+    {
+      "group": "claim",
+      "label": "LUCA age and precision",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Abstract",
+      "outputs": "4.2 Ga; 4.09\u20134.33 Ga",
+      "validation_weakness": "conditional posterior; uncertainty",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "chronology:statistical",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "age"
+    },
+    {
+      "group": "claim",
+      "label": "Relative and crown chronology",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Fig. 1",
+      "outputs": "Fig. 1 node ages",
+      "validation_weakness": "conditional archive; varying sensitivity",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "chronology:statistical",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "crowns"
+    },
+    {
+      "group": "claim",
+      "label": "Hadean placement",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Conclusions",
+      "outputs": "age classification",
+      "validation_weakness": "conditional historical posterior",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "age:mathematical",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "hadean"
+    },
+    {
+      "group": "claim",
+      "label": "Rapid pre-LUCA evolution",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Conclusions",
+      "outputs": "short terrestrial interval",
+      "validation_weakness": "conditional interpretation",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "age:interpretative,geology:empirical,complex:interpretative",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "rapid"
+    },
+    {
+      "group": "gene",
+      "label": "700 modern reference genomes",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "350 Archaea,350 Bacteria",
+      "validation_weakness": "deposited; sampling/architecture transfer",
+      "uncertainty": "input selection or empirical uncertainty",
+      "rule": "INPUT",
+      "input_dependencies": "",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "modern_genomes"
+    },
+    {
+      "group": "gene",
+      "label": "KO/COG family definitions",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "functional clusters",
+      "validation_weakness": "deposited alternatives; paralogy/annotation",
+      "uncertainty": "input selection or empirical uncertainty",
+      "rule": "INPUT",
+      "input_dependencies": "",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "family"
+    },
+    {
+      "group": "gene",
+      "label": "Universal marker alignments",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "57 markers final",
+      "validation_weakness": "fixed marker selection",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "modern_genomes:empirical",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "markers"
+    },
+    {
+      "group": "gene",
+      "label": "Species-tree topologies",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "ML and constrained",
+      "validation_weakness": "AU ambiguous; alternative tables",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "markers:computational",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "species"
+    },
+    {
+      "group": "gene",
+      "label": "Gene-family alignments",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "KO/COG homologs",
+      "validation_weakness": "gene family curation",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "modern_genomes:empirical,family:empirical",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "gene_align"
+    },
+    {
+      "group": "gene",
+      "label": "Bootstrap gene trees",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "gene tree distributions",
+      "validation_weakness": "ALE input; topology/model uncertainty",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "gene_align:computational",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "gene_trees"
+    },
+    {
+      "group": "gene",
+      "label": "Reconciliation procedure",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "duplication/transfer/loss, missing fraction",
+      "validation_weakness": "software and origination assumptions",
+      "uncertainty": "input selection or empirical uncertainty",
+      "rule": "INPUT",
+      "input_dependencies": "",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "ale"
+    },
+    {
+      "group": "gene",
+      "label": "Ancestral reconciliation",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "per-family root outputs",
+      "validation_weakness": "two species topologies; conditional model",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "gene_trees:computational,species:statistical,ale:computational",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "reconcile"
+    },
+    {
+      "group": "gene",
+      "label": "Ancestral marginal presence",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "median PP per family",
+      "validation_weakness": "archived tables; joint dependence unresolved",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "reconcile:statistical",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "pp"
+    },
+    {
+      "group": "gene",
+      "label": "Both-domain inclusion",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": ">1% each domain",
+      "validation_weakness": "flags verified; nested thresholds",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "modern_genomes:empirical,gene_align:empirical",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "sampling"
+    },
+    {
+      "group": "gene",
+      "label": "Categorical gene selection",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "PP .5/.75",
+      "validation_weakness": "flags verified; threshold fragility",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "pp:mathematical,sampling:mathematical",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "threshold"
+    },
+    {
+      "group": "gene",
+      "label": "Independent simulated family counts",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Genome size methods",
+      "outputs": "100 KEGG genomes",
+      "validation_weakness": "independent draws; covariance unidentified",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "pp:statistical",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "count"
+    },
+    {
+      "group": "gene",
+      "label": "Modern regression training",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Genome size methods",
+      "outputs": "700 genomes, size/proteins vs KO count",
+      "validation_weakness": "LOESS reproduced; transfer residuals",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "modern_genomes:empirical,family:empirical",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "training"
+    },
+    {
+      "group": "gene",
+      "label": "LOESS predictions",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Genome size methods",
+      "outputs": "fitted mean and SE",
+      "validation_weakness": "verified; residual variability omitted",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "training:statistical,count:statistical",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "regression"
+    },
+    {
+      "group": "claim",
+      "label": "Individual genome minimum",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Genome size and cellular features",
+      "outputs": "2.75 Mb; at least 2.5 Mb",
+      "validation_weakness": "mean CI and alternative definitions",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "regression:statistical",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "genomesize"
+    },
+    {
+      "group": "claim",
+      "label": "Individual protein count",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Genome size and cellular features",
+      "outputs": "2657 proteins",
+      "validation_weakness": "mean CI, not explicit gene inventory",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "regression:statistical",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "proteome"
+    },
+    {
+      "group": "gene",
+      "label": "Modern molecular functional labels",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "KEGG/COG map",
+      "validation_weakness": "homology/function transfer uncertain",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "family:empirical",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "annotations"
+    },
+    {
+      "group": "function",
+      "label": "Pathwise module completeness",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Metabolic pathway analysis",
+      "outputs": "Anvi\u2019o maps",
+      "validation_weakness": "Data 3; partial modules",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "threshold:computational,annotations:biological",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "pathway"
+    },
+    {
+      "group": "function",
+      "label": "Wood\u2013Ljungdahl interpretation",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "acetyl-CoA metabolism",
+      "validation_weakness": "variant-specific and component uncertainty",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "pathway:biological",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "wlp"
+    },
+    {
+      "group": "claim",
+      "label": "Anaerobic physiology",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "terminal oxidase absence",
+      "validation_weakness": "conditional detection/annotation",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "pp:statistical,annotations:biological",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "anaerobic"
+    },
+    {
+      "group": "claim",
+      "label": "Acetogenic physiology",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "potential growth/carbon fixation",
+      "validation_weakness": "flux and energy coupling unresolved",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "wlp:biological,anaerobic:interpretative",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "acetogen"
+    },
+    {
+      "group": "claim",
+      "label": "ATP synthesis apparatus",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "named A/B/I/K",
+      "validation_weakness": "joint support and additional subunits",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "threshold:statistical,annotations:biological",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "atp"
+    },
+    {
+      "group": "claim",
+      "label": "Early immune apparatus",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "Cas effectors",
+      "validation_weakness": "Cas1 discrepancy, adaptation uncertain",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "threshold:statistical,annotations:biological",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "immune"
+    },
+    {
+      "group": "claim",
+      "label": "Membrane/cellular machinery",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "Sec, lipids, MreB",
+      "validation_weakness": "composition explicitly uncertain",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "threshold:statistical,annotations:biological",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "membrane"
+    },
+    {
+      "group": "claim",
+      "label": "Translation apparatus",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Genome size and cellular features",
+      "outputs": "ribosomal and aaRS support",
+      "validation_weakness": "incomplete inventories; independent homology",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "OR",
+      "input_dependencies": "threshold:statistical,universal:empirical",
+      "independent_support": "comparative homology",
+      "id": "translation"
+    },
+    {
+      "group": "external",
+      "label": "Independent universal homology",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "translation/genetic code",
+      "validation_weakness": "published comparative context",
+      "uncertainty": "input selection or empirical uncertainty",
+      "rule": "INPUT",
+      "input_dependencies": "",
+      "independent_support": "comparative homology",
+      "id": "universal"
+    },
+    {
+      "group": "claim",
+      "label": "Prokaryote-grade cellular complexity",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "quantitative and qualitative support",
+      "validation_weakness": "graded evidence; selected operational routes",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "WEIGHTED",
+      "input_dependencies": "proteome:interpretative,membrane:interpretative,translation:interpretative",
+      "independent_support": "comparative homology",
+      "id": "complex"
+    },
+    {
+      "group": "ecology",
+      "label": "Geochemical hydrogen supply",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "modern 1.4e12 mol H2/yr",
+      "validation_weakness": "external model estimates",
+      "uncertainty": "input selection or empirical uncertainty",
+      "rule": "INPUT",
+      "input_dependencies": "",
+      "independent_support": "separate external model conditional",
+      "id": "h2"
+    },
+    {
+      "group": "ecology",
+      "label": "Atmospheric recycling model",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "methane photochemistry",
+      "validation_weakness": "external conditional model ref 69",
+      "uncertainty": "input selection or empirical uncertainty",
+      "rule": "INPUT",
+      "input_dependencies": "",
+      "independent_support": "separate external model conditional",
+      "id": "recycling"
+    },
+    {
+      "group": "ecology",
+      "label": "Hypothetical contemporaries",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "methanogenic niche",
+      "validation_weakness": "occupation unobserved",
+      "uncertainty": "input selection or empirical uncertainty",
+      "rule": "INPUT",
+      "input_dependencies": "",
+      "independent_support": "separate external model conditional",
+      "id": "methanogens"
+    },
+    {
+      "group": "ecology",
+      "label": "Acetogenic ecological scenario",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "niche production, recycling",
+      "validation_weakness": "conditional scenario",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "acetogen:conditional,h2:conditional,methanogens:conditional",
+      "independent_support": "separate external model conditional",
+      "id": "ecoscenario"
+    },
+    {
+      "group": "claim",
+      "label": "Established ecosystem interpretation",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Abstract",
+      "outputs": "coexisting microbes",
+      "validation_weakness": "niche inference; no direct contemporaries",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "ecoscenario:interpretative",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "ecosystem"
+    },
+    {
+      "group": "claim",
+      "label": "Productivity estimate",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "1\u20137e12 mol C/yr",
+      "validation_weakness": "external model conditional",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "ecoscenario:conditional,recycling:conditional",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "productivity"
+    },
+    {
+      "group": "ecology",
+      "label": "N supply and redox assumptions",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "burial and HCN/lightning",
+      "validation_weakness": "external model and modern C:N",
+      "uncertainty": "input selection or empirical uncertainty",
+      "rule": "INPUT",
+      "input_dependencies": "",
+      "independent_support": "separate external model conditional",
+      "id": "nutrients"
+    },
+    {
+      "group": "claim",
+      "label": "Hydrogen rather than N limitation",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Main text or Methods",
+      "outputs": "scenario nutrient budget",
+      "validation_weakness": "conditional inputs",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "productivity:conditional,nutrients:conditional",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "nutrientlimit"
+    },
+    {
+      "group": "claim",
+      "label": "Hadean biosphere interpretation",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Abstract",
+      "outputs": "dated ecological scenario",
+      "validation_weakness": "requires chronological and biological routes",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "hadean:conditional,ecosystem:interpretative",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "hadeaneco"
+    },
+    {
+      "group": "external",
+      "label": "Kipping anthropic model",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Abstract",
+      "outputs": "external fixed-age odds calculation",
+      "validation_weakness": "verified equations; separate assumptions",
+      "uncertainty": "input selection or empirical uncertainty",
+      "rule": "INPUT",
+      "input_dependencies": "",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "kipping_model"
+    },
+    {
+      "group": "external",
+      "label": "Abramov thermal model",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Abstract",
+      "outputs": "independent thermal simulations",
+      "validation_weakness": "external model; separate assumptions",
+      "uncertainty": "input selection or empirical uncertainty",
+      "rule": "INPUT",
+      "input_dependencies": "",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "thermal_model"
+    },
+    {
+      "group": "downstream",
+      "label": "Kipping age-dependent odds",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Abstract",
+      "outputs": "13:1 nominal; threshold 4.172515",
+      "validation_weakness": "external formula verified Phase V",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "age:empirical,kipping_model:conditional",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "kipping"
+    },
+    {
+      "group": "downstream",
+      "label": "Abramov temporal juxtaposition",
+      "source": "https://doi.org/10.1038/s41559-024-02461-1",
+      "section": "Abstract",
+      "outputs": "LUCA interval / thermal optimum",
+      "validation_weakness": "independent thermal model remains",
+      "uncertainty": "conditional on listed input and model",
+      "rule": "AND",
+      "input_dependencies": "age:empirical,thermal_model:conditional",
+      "independent_support": "see evidence routes; no additional route modeled",
+      "id": "abramov"
+    },
+    {
+      "label": "archaeal methyl branch probability proxy",
+      "group": "vii",
+      "source": "Phase VII PHYSIOLOGICAL_SUPPORT_MATRIX.tsv",
+      "rule": "conditional benchmark",
+      "id": "vii_methyl"
+    },
+    {
+      "label": "complete ATP reference support",
+      "group": "vii",
+      "source": "Phase VII PHYSIOLOGICAL_SUPPORT_MATRIX.tsv",
+      "rule": "conditional benchmark",
+      "id": "vii_atp"
+    },
+    {
+      "label": "acetate production route support",
+      "group": "vii",
+      "source": "Phase VII PHYSIOLOGICAL_SUPPORT_MATRIX.tsv",
+      "rule": "conditional benchmark",
+      "id": "vii_acetate"
+    },
+    {
+      "label": "nitrate assimilation topology sensitivity",
+      "group": "vii",
+      "source": "Phase VII PHYSIOLOGICAL_SUPPORT_MATRIX.tsv",
+      "rule": "conditional benchmark",
+      "id": "vii_nitrate"
+    },
+    {
+      "label": "COG vs KO family support",
+      "group": "vii",
+      "source": "Phase VII PHYSIOLOGICAL_SUPPORT_MATRIX.tsv",
+      "rule": "conditional benchmark",
+      "id": "vii_cog"
+    },
+    {
+      "label": "joint function conditioned on marginal probabilities",
+      "group": "vii",
+      "source": "Phase VII PHYSIOLOGICAL_SUPPORT_MATRIX.tsv",
+      "rule": "conditional benchmark",
+      "id": "vii_joint"
+    },
+    {
+      "id": "viii_membership",
+      "label": "KO\u2013COG deposited FASTA fingerprint comparison",
+      "source": "evidence/reciprocal-fasta-fingerprints.tsv"
+    },
+    {
+      "id": "viii_consensus",
+      "label": "Three-configuration consensus thresholds",
+      "source": "evidence/consensus-support.tsv"
+    },
+    {
+      "id": "viii_block_cv",
+      "label": "Order and phylum holdout predictions",
+      "source": "evidence/genome-cross-validation.tsv"
+    },
+    {
+      "id": "viii_budget",
+      "label": "External reductant and recycled throughput budgets",
+      "source": "evidence/ecological-scenarios.tsv"
+    },
+    {
+      "id": "viii_acd",
+      "label": "Alternative ADP-forming acetate production",
+      "source": "evidence/acetogenesis-alternatives.tsv"
+    }
+  ],
+  "edges": [
+    {
+      "kind": "empirical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "seq",
+      "target": "dating_topology"
+    },
+    {
+      "kind": "computational",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "seq",
+      "target": "bl"
+    },
+    {
+      "kind": "empirical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "seq",
+      "target": "rate_height"
+    },
+    {
+      "kind": "empirical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "dating_taxa",
+      "target": "dating_topology"
+    },
+    {
+      "kind": "computational",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "dating_topology",
+      "target": "bl"
+    },
+    {
+      "kind": "mathematical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "dating_topology",
+      "target": "crossbrace"
+    },
+    {
+      "kind": "computational",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "dating_topology",
+      "target": "rate_height"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "submodel",
+      "target": "bl"
+    },
+    {
+      "kind": "computational",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "bl",
+      "target": "surrogate"
+    },
+    {
+      "kind": "empirical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "geology",
+      "target": "ceiling"
+    },
+    {
+      "kind": "empirical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "geology",
+      "target": "nominal"
+    },
+    {
+      "kind": "empirical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "geology",
+      "target": "rapid"
+    },
+    {
+      "kind": "mathematical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "ceiling",
+      "target": "nominal"
+    },
+    {
+      "kind": "mathematical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "ceiling",
+      "target": "rate"
+    },
+    {
+      "kind": "mathematical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "nominal",
+      "target": "effective"
+    },
+    {
+      "kind": "mathematical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "crossbrace",
+      "target": "effective"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "effective",
+      "target": "chronology"
+    },
+    {
+      "kind": "mathematical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "rate_height",
+      "target": "rate"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "rate",
+      "target": "clock"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "clock",
+      "target": "chronology"
+    },
+    {
+      "kind": "computational",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "surrogate",
+      "target": "chronology"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "chronology",
+      "target": "age"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "chronology",
+      "target": "crowns"
+    },
+    {
+      "kind": "mathematical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "age",
+      "target": "hadean"
+    },
+    {
+      "kind": "interpretative",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "age",
+      "target": "rapid"
+    },
+    {
+      "kind": "empirical",
+      "provenance": "Phase V DOWNSTREAM_QUANTITATIVE_CONSEQUENCES.md; external article",
+      "logic": "AND",
+      "source": "age",
+      "target": "kipping"
+    },
+    {
+      "kind": "empirical",
+      "provenance": "Phase V DOWNSTREAM_QUANTITATIVE_CONSEQUENCES.md; external article",
+      "logic": "AND",
+      "source": "age",
+      "target": "abramov"
+    },
+    {
+      "kind": "conditional",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "hadean",
+      "target": "hadeaneco"
+    },
+    {
+      "kind": "empirical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "modern_genomes",
+      "target": "markers"
+    },
+    {
+      "kind": "empirical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "modern_genomes",
+      "target": "gene_align"
+    },
+    {
+      "kind": "empirical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "modern_genomes",
+      "target": "sampling"
+    },
+    {
+      "kind": "empirical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "modern_genomes",
+      "target": "training"
+    },
+    {
+      "kind": "empirical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "family",
+      "target": "gene_align"
+    },
+    {
+      "kind": "empirical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "family",
+      "target": "training"
+    },
+    {
+      "kind": "empirical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "family",
+      "target": "annotations"
+    },
+    {
+      "kind": "computational",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "markers",
+      "target": "species"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "species",
+      "target": "reconcile"
+    },
+    {
+      "kind": "computational",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "gene_align",
+      "target": "gene_trees"
+    },
+    {
+      "kind": "empirical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "gene_align",
+      "target": "sampling"
+    },
+    {
+      "kind": "computational",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "gene_trees",
+      "target": "reconcile"
+    },
+    {
+      "kind": "computational",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "ale",
+      "target": "reconcile"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "reconcile",
+      "target": "pp"
+    },
+    {
+      "kind": "mathematical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "pp",
+      "target": "threshold"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "pp",
+      "target": "count"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "pp",
+      "target": "anaerobic"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "Phase VII bounds",
+      "source": "pp",
+      "target": "vii_methyl"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "Phase VII bounds",
+      "source": "pp",
+      "target": "vii_atp"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "Phase VII bounds",
+      "source": "pp",
+      "target": "vii_acetate"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "Phase VII bounds",
+      "source": "pp",
+      "target": "vii_nitrate"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "Phase VII bounds",
+      "source": "pp",
+      "target": "vii_cog"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "Phase VII bounds",
+      "source": "pp",
+      "target": "vii_joint"
+    },
+    {
+      "kind": "mathematical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "sampling",
+      "target": "threshold"
+    },
+    {
+      "kind": "computational",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "threshold",
+      "target": "pathway"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "threshold",
+      "target": "atp"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "threshold",
+      "target": "immune"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "threshold",
+      "target": "membrane"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "OR",
+      "source": "threshold",
+      "target": "translation"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "count",
+      "target": "regression"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "training",
+      "target": "regression"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "regression",
+      "target": "genomesize"
+    },
+    {
+      "kind": "statistical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "regression",
+      "target": "proteome"
+    },
+    {
+      "kind": "interpretative",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "WEIGHTED",
+      "source": "proteome",
+      "target": "complex"
+    },
+    {
+      "kind": "biological",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "annotations",
+      "target": "pathway"
+    },
+    {
+      "kind": "biological",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "annotations",
+      "target": "anaerobic"
+    },
+    {
+      "kind": "biological",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "annotations",
+      "target": "atp"
+    },
+    {
+      "kind": "biological",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "annotations",
+      "target": "immune"
+    },
+    {
+      "kind": "biological",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "annotations",
+      "target": "membrane"
+    },
+    {
+      "kind": "biological",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "pathway",
+      "target": "wlp"
+    },
+    {
+      "kind": "biological",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "wlp",
+      "target": "acetogen"
+    },
+    {
+      "kind": "interpretative",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "anaerobic",
+      "target": "acetogen"
+    },
+    {
+      "kind": "conditional",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "acetogen",
+      "target": "ecoscenario"
+    },
+    {
+      "kind": "interpretative",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "WEIGHTED",
+      "source": "membrane",
+      "target": "complex"
+    },
+    {
+      "kind": "interpretative",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "WEIGHTED",
+      "source": "translation",
+      "target": "complex"
+    },
+    {
+      "kind": "empirical",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "OR",
+      "source": "universal",
+      "target": "translation"
+    },
+    {
+      "kind": "interpretative",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "complex",
+      "target": "rapid"
+    },
+    {
+      "kind": "conditional",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "h2",
+      "target": "ecoscenario"
+    },
+    {
+      "kind": "conditional",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "recycling",
+      "target": "productivity"
+    },
+    {
+      "kind": "conditional",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "methanogens",
+      "target": "ecoscenario"
+    },
+    {
+      "kind": "interpretative",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "ecoscenario",
+      "target": "ecosystem"
+    },
+    {
+      "kind": "conditional",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "ecoscenario",
+      "target": "productivity"
+    },
+    {
+      "kind": "interpretative",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "ecosystem",
+      "target": "hadeaneco"
+    },
+    {
+      "kind": "conditional",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "productivity",
+      "target": "nutrientlimit"
+    },
+    {
+      "kind": "conditional",
+      "provenance": "https://doi.org/10.1038/s41559-024-02461-1",
+      "logic": "AND",
+      "source": "nutrients",
+      "target": "nutrientlimit"
+    },
+    {
+      "kind": "conditional",
+      "provenance": "Phase V DOWNSTREAM_QUANTITATIVE_CONSEQUENCES.md; external article",
+      "logic": "AND",
+      "source": "kipping_model",
+      "target": "kipping"
+    },
+    {
+      "kind": "conditional",
+      "provenance": "Phase V DOWNSTREAM_QUANTITATIVE_CONSEQUENCES.md; external article",
+      "logic": "AND",
+      "source": "thermal_model",
+      "target": "abramov"
+    },
+    {
+      "kind": "conditional",
+      "provenance": "Phase VII audit; reassessment route, biological alternatives unresolved",
+      "source": "vii_methyl",
+      "target": "wlp"
+    },
+    {
+      "kind": "conditional",
+      "provenance": "Phase VII audit; reassessment route, biological alternatives unresolved",
+      "source": "vii_atp",
+      "target": "atp"
+    },
+    {
+      "kind": "conditional",
+      "provenance": "Phase VII audit; reassessment route, biological alternatives unresolved",
+      "source": "vii_acetate",
+      "target": "acetogen"
+    },
+    {
+      "kind": "conditional",
+      "provenance": "Phase VII audit; reassessment route, biological alternatives unresolved",
+      "source": "vii_nitrate",
+      "target": "nutrientlimit"
+    },
+    {
+      "kind": "conditional",
+      "provenance": "Phase VII audit; reassessment route, biological alternatives unresolved",
+      "source": "vii_cog",
+      "target": "membrane"
+    },
+    {
+      "kind": "conditional",
+      "provenance": "Phase VII audit; reassessment route, biological alternatives unresolved",
+      "source": "vii_joint",
+      "target": "acetogen"
+    },
+    {
+      "source": "reconcile",
+      "target": "viii_membership",
+      "type": "computational"
+    },
+    {
+      "source": "viii_membership",
+      "target": "viii_consensus",
+      "type": "statistical"
+    },
+    {
+      "source": "pp",
+      "target": "viii_consensus",
+      "type": "statistical"
+    },
+    {
+      "source": "modern_genomes",
+      "target": "viii_block_cv",
+      "type": "statistical"
+    },
+    {
+      "source": "viii_consensus",
+      "target": "vii_joint",
+      "type": "statistical"
+    },
+    {
+      "source": "h2",
+      "target": "viii_budget",
+      "type": "mass balance"
+    },
+    {
+      "source": "recycling",
+      "target": "viii_budget",
+      "type": "ecological"
+    },
+    {
+      "source": "viii_budget",
+      "target": "productivity",
+      "type": "conditional ecological extrapolation"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Global agreement and local topology sensitivity
+
+The 7,465 paired margins give Pearson **0.67202754**, Spearman **0.77261**, mean absolute change **0.15731**, median absolute change **0.05946** and RMSE **0.26354**. At 0.75, **235** paired KOs cross down and **640** cross up. Among these, **146** fall from ≥0.75 to <0.50 and **439** rise from <0.50 to ≥0.75. Among the publication-style stringent sets there are 289 shared and 838 in the union, for Jaccard **0.34487**. [Topology statistics](../evidence/topology-sensitivity.tsv)
+
+K02124 falls by **70.93 percentage points**, limiting the named ATPase core. GlyRS beta K01879 falls from 97.23% to 17.61%, while a separate single-family GlyRS solution retains strong support. This is an example of biochemical redundancy protecting a function against a substantial family-level reversal. [Ranked reversals](../evidence/ranked-reversals.tsv)
+
+For a mathematical example, append (0,1) to two identical vectors consisting of m zeros and m ones. The Pearson correlation of the resulting vectors is m/(m+1), which approaches one while the appended required component reverses completely. Any conjunction requiring that component and otherwise certain requirements reverses from zero to one. The real-data statistics above measure the observed instability. The analysis includes main-text and targeted-event subsets. A separate exhaustive annotation of every label in the original Fig. 3 is outstanding.

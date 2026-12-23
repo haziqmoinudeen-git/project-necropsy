@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite this computational audit using the following metadata."
+title: "Project Necropsy"
+type: software
+version: "1.0.0"
+date-released: 2026-12-23
+authors:
+  - family-names: Moinudeen
+    given-names: Haziq
+    affiliation: "UCL Elizabeth Garrett Anderson Institute for Women's Health, University College London, United Kingdom"
+  - family-names: Duygu
+    given-names: Alp
+    affiliation: "UCL Department of Chemistry, University College London, United Kingdom"
+repository-code: "https://github.com/haziqmoinudeen-git/project-necropsy"
